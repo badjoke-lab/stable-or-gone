@@ -62,6 +62,7 @@ import eventDetailsBatchAOData from '../../../data/event-details-batch-ao.json';
 import evidenceBatchAOData from '../../../data/evidence-batch-ao.json';
 import knownUnknownsBatchAOData from '../../../data/batch-ao-review-gaps.json';
 import reserveProfilesBatchAOData from '../../../data/batch-ao-reserve-redemption.json';
+import deploymentsBatchAOData from '../../../data/batch-ao-deployments.json';
 
 type IdentifiedRow = { id: string; [key: string]: unknown };
 
@@ -127,3 +128,4 @@ appendUniqueRows(eventDetailsBatchACData as IdentifiedRow[], eventDetailsBatchAO
 appendUniqueRows(evidenceBatchACData as IdentifiedRow[], evidenceBatchAOData as IdentifiedRow[]);
 appendUniqueRows(knownUnknownsBatchACData as IdentifiedRow[], knownUnknownsBatchAOData as IdentifiedRow[]);
 appendUniqueRows(reserveProfilesBatchACData as IdentifiedRow[], reserveProfilesBatchAOData as IdentifiedRow[]);
+appendUniqueRows(deploymentsBatchACData as IdentifiedRow[], deploymentsBatchAOData as IdentifiedRow[]);
