@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "batch_id": "batch_ao",
+  "reviewed_at": "2026-11-30",
+  "base_canonical_assets": 144,
+  "prescreen_pool": [
+    {
+      "name": "USDJ",
+      "symbol": "USDJ",
+      "issuer_or_operator": "JUST (JUST DAO / JustStable team)",
+      "reference": "USD",
+      "decision": "promote",
+      "candidate_id": null,
+      "primary_sources": [
+        "https://justorg.zendesk.com/hc/en-us/articles/46999264046233-Announcement-on-the-USDJ-Sunset-Plan",
+        "https://justorg.zendesk.com/hc/en-us/articles/47628627025305-USDJ-Market-Wind-Down-Plan",
+        "https://justorg.zendesk.com/hc/en-us/articles/50031932547097-Announcement-on-the-USDJ-Sunset-Plan-Extension-Risk-Reminder",
+        "https://justorg.zendesk.com/hc/en-us/articles/52522137299737-Announcement-on-the-Sunset-and-Transition-of-USDJ-From-Stablecoin-to-Fixed-Rate-Financial-System",
+        "https://justorg.zendesk.com/hc/en-us/articles/52719795613465-Updates-on-Handling-of-Funds-Not-Timely-Returned-Following-USDJ-System-Shutdown",
+        "https://tronscan.org/#/token20/TMwFHYXLJaRUPeW6421aqXL4ZEzPRFGkGT"
+      ],
+      "reason": "JUST primary announcements establish the full USDJ lifecycle end state: Sunset Plan announced May 16, 2025, CDP system permanently decommissioned September 30, 2025, and system shutdown with fixed-rate transition on November 17, 2025. TRONSCAN establishes the TRON mainnet token identity and contract address. Exact launch date, legal issuer entity, final redeemed/remaining balances and current exchange-channel availability are not established and remain recorded as review gaps rather than inferred."
+    }
+  ],
+  "summary": {
+    "advance_to_canonical_promotion": 1
+  },
+  "boundary": "Only USDJ advances, and only as a terminated historical record. Promotion remains subject to the repository review gate: the governing authority adoption and the final merge decision are the repository owner's reviewed decisions, not automated steps."
+}

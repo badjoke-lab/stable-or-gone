@@ -44,6 +44,20 @@
       "identity_basis": "canonical JPYR slug, symbol, Ethereum deployment, and affiliated source review",
       "evidence": "No independently reviewed token-specific local JPYR logo asset is established in this intake. Retain the neutral monogram fallback rather than substituting IZAKA-YA or another project/issuer mark.",
       "transformation": "none"
+    },
+    {
+      "slug": "usdj",
+      "name": "USDJ",
+      "symbol": "USDJ",
+      "decision": "neutral_fallback",
+      "mark_type": "official_project_mark",
+      "asset_path": null,
+      "source_page": "https://tronscan.org/#/token20/TMwFHYXLJaRUPeW6421aqXL4ZEzPRFGkGT",
+      "source_asset_url": null,
+      "source_class": "primary_announcements_and_explorer_record_no_token_specific_local_mark_recorded",
+      "identity_basis": "canonical slug, stablecoin name, symbol, issuer, and PR #694 first-party source review",
+      "evidence": "No token-specific local logo decision was recorded when USDJ entered the canonical registry in PR #694; retain the neutral monogram fallback rather than substituting a JUST issuer or project mark.",
+      "transformation": "none"
     }
   ]
 }

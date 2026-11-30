@@ -1,0 +1,15 @@
+[
+  {
+    "id": "sog_st_usdj",
+    "availability": "none",
+    "source": "none",
+    "accrual": "none",
+    "rate": "none",
+    "related_asset_ids": [],
+    "evidence_ids": [
+      "sog_src_usdj_sunset_plan_zendesk_20250516",
+      "sog_src_usdj_sunset_transition_zendesk_20251117"
+    ],
+    "notes": "USDJ carried no issuer yield, interest or rebase entitlement for holders; the stability fee under the original CDP design was paid by borrowers, not distributed to holders. The protocol has been shut down since November 17, 2025."
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "id": "sog_st_usdj",
+    "classifications": [
+      {
+        "classification": "protocol_asset",
+        "jurisdiction": null,
+        "effective_from": null,
+        "effective_to": "2025-11-17",
+        "authority_or_basis": "USDJ was a protocol-issued TRON stablecoin minted against TRX locked in JUST collateralized debt positions. The legal issuer entity and jurisdiction behind the JUST operator names are not established in the reviewed primary sources, so no statutory token classification or regulated-issuer status is asserted here.",
+        "confidence": "medium",
+        "evidence_ids": [
+          "sog_src_usdj_sunset_plan_zendesk_20250516",
+          "sog_src_usdj_sunset_transition_zendesk_20251117"
+        ]
+      }
+    ],
+    "holder_claim_type": "protocol_redemption_right",
+    "claim_against_organization_ids": [
+      "sog_issuer_just"
+    ],
+    "reserve_ownership": "protocol_controlled",
+    "reserve_segregation": "not_applicable",
+    "bankruptcy_remoteness": "not_established",
+    "licensed_or_regulated_as": [],
+    "notes": "Holders' protocol redemption right ran through the JUST CDP system and ended with its permanent decommissioning on September 30, 2025; post-shutdown treatment is an operator-run fixed-rate exchange (1 USDJ = 1.5532 TRX), not a continuing legal redemption claim. Collateral was TRX locked in protocol CDP contracts rather than a segregated reserve account, and no bankruptcy-remoteness or licensing claim is established in the reviewed sources.",
+    "evidence_ids": [
+      "sog_src_usdj_sunset_plan_zendesk_20250516",
+      "sog_src_usdj_sunset_extension_zendesk_20250822",
+      "sog_src_usdj_sunset_transition_zendesk_20251117"
+    ]
+  }
+]
