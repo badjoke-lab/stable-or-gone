@@ -53,6 +53,16 @@ import knownUnknownsBatchAMData from '../../../data/batch-am-review-gaps.json';
 import deploymentsBatchAMData from '../../../data/batch-am-deployments.json';
 import reserveProfilesBatchAMData from '../../../data/batch-am-reserve-redemption.json';
 
+import stablecoinsBatchAOData from '../../../data/stablecoins-batch-ao.json';
+import stablecoinClassificationBatchAOData from '../../../data/stablecoin-classification-batch-ao.json';
+import organizationsBatchAOData from '../../../data/organizations-batch-ao.json';
+import relationshipsBatchAOData from '../../../data/relationships-batch-ao.json';
+import eventsBatchAOData from '../../../data/events-batch-ao.json';
+import eventDetailsBatchAOData from '../../../data/event-details-batch-ao.json';
+import evidenceBatchAOData from '../../../data/evidence-batch-ao.json';
+import knownUnknownsBatchAOData from '../../../data/batch-ao-review-gaps.json';
+import reserveProfilesBatchAOData from '../../../data/batch-ao-reserve-redemption.json';
+
 type IdentifiedRow = { id: string; [key: string]: unknown };
 
 const appendUniqueRows = (target: IdentifiedRow[], additions: IdentifiedRow[]) => {
@@ -107,3 +117,13 @@ appendUniqueRows(evidenceBatchACData as IdentifiedRow[], evidenceBatchAMData as 
 appendUniqueRows(knownUnknownsBatchACData as IdentifiedRow[], knownUnknownsBatchAMData as IdentifiedRow[]);
 appendUniqueRows(deploymentsBatchACData as IdentifiedRow[], deploymentsBatchAMData as IdentifiedRow[]);
 appendUniqueRows(reserveProfilesBatchACData as IdentifiedRow[], reserveProfilesBatchAMData as IdentifiedRow[]);
+
+appendUniqueRows(stablecoinsBatchACData as IdentifiedRow[], stablecoinsBatchAOData as IdentifiedRow[]);
+appendUniqueRows(stablecoinClassificationBatchACData as IdentifiedRow[], stablecoinClassificationBatchAOData as IdentifiedRow[]);
+appendUniqueRows(organizationsBatchACData as IdentifiedRow[], organizationsBatchAOData as IdentifiedRow[]);
+appendUniqueRows(relationshipsBatchACData as IdentifiedRow[], relationshipsBatchAOData as IdentifiedRow[]);
+appendUniqueRows(eventsBatchACData as IdentifiedRow[], eventsBatchAOData as IdentifiedRow[]);
+appendUniqueRows(eventDetailsBatchACData as IdentifiedRow[], eventDetailsBatchAOData as IdentifiedRow[]);
+appendUniqueRows(evidenceBatchACData as IdentifiedRow[], evidenceBatchAOData as IdentifiedRow[]);
+appendUniqueRows(knownUnknownsBatchACData as IdentifiedRow[], knownUnknownsBatchAOData as IdentifiedRow[]);
+appendUniqueRows(reserveProfilesBatchACData as IdentifiedRow[], reserveProfilesBatchAOData as IdentifiedRow[]);
