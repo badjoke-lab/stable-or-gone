@@ -1,13 +1,15 @@
 # JUST / USDJ bounded record-growth authority — 2026-12-01
 
-Status: proposed — pending the repository owner's reviewed adoption
+Status: adopted by the repository owner on 2026-12-01
 Implementation PR: #694 (batch ao)
+
+Adoption record: the repository owner approved adoption of this USDJ-bounded individual authority on 2026-12-01. This status update was applied to the PR #694 branch on the owner's instruction; the document was originally included in PR #694 as *proposed — pending the repository owner's reviewed adoption* (commit `77046454`). Adoption settles the governing authority for this one lane only and does not merge PR #694, which remains subject to the owner's separate merge decision under the review gate.
 
 ## Purpose
 
 Authorize one bounded canonical record-growth lane for JUST's USDJ stable asset, covering its complete wind-down: the Sunset Plan announced on 2025-05-16, the permanent decommissioning of the CDP system on 2025-09-30, and the shutdown of the USDJ system with transition to a fixed exchange ratio (1 USDJ = 1.5532 TRX) on 2025-11-17.
 
-This individual authority is proposed because the governing basis for a single terminated-asset registration in the current stage (`POST_CUTOVER_STATS_HEALTH_COMPLETE`) is not unambiguously established by the merged documents alone:
+This individual authority was proposed because the governing basis for a single terminated-asset registration in the current stage (`POST_CUTOVER_STATS_HEALTH_COMPLETE`) is not unambiguously established by the merged documents alone:
 
 - `config/record-growth-300-authority.json` (status `active_after_merge`) authorizes reviewed canonical growth from 119 to exactly 300 stable assets, and the post-351 growth specification groups growth candidates to include failed, discontinued, migrated, or rebranded assets. At 144 canonical assets, a 145th asset is numerically inside that target.
 - However, no merged document confirms that the record-growth-300 framework remains the governing authority for a single-asset terminated registration after the later stage transitions, and it prohibits automatic candidate promotion (`automatic_candidate_promotion_authorized: false`).
