@@ -15,7 +15,7 @@
         ]
       }
     ],
-    "holder_claim_type": "protocol_redemption_right",
+    "holder_claim_type": "no_direct_claim",
     "claim_against_organization_ids": [
       "sog_issuer_just"
     ],
@@ -23,7 +23,7 @@
     "reserve_segregation": "not_applicable",
     "bankruptcy_remoteness": "not_established",
     "licensed_or_regulated_as": [],
-    "notes": "Holders' protocol redemption right ran through the JUST CDP system and ended with its permanent decommissioning on September 30, 2025; post-shutdown treatment is an operator-run fixed-rate exchange (1 USDJ = 1.5532 TRX), not a continuing legal redemption claim. Collateral was TRX locked in protocol CDP contracts rather than a segregated reserve account, and no bankruptcy-remoteness or licensing claim is established in the reviewed sources.",
+    "notes": "Ordinary USDJ holders had no direct redemption claim against the protocol: in the JUST CDP system, redeeming collateral was available only to a CDP owner, who repaid their own USDJ debt (with the stability fee paid in JST) to release their own locked TRX collateral. That borrower collateral release is not a holder redemption right, and this profile follows the corpus line for Maker-style CDP assets (DAI and MIM are recorded as no_direct_claim, with MIM's notes stating the same borrower-collateral-release reasoning). Holders who were not CDP owners exited through secondary-market liquidity. Post-shutdown treatment is an operator-run fixed-rate exchange (1 USDJ = 1.5532 TRX) plus operator and HTX exchange channels announced on November 24, 2025, not a continuing legal or protocol redemption claim. Collateral was TRX locked in protocol CDP contracts rather than a segregated reserve account, and no bankruptcy-remoteness or licensing claim is established in the reviewed sources.",
     "evidence_ids": [
       "sog_src_usdj_sunset_plan_zendesk_20250516",
       "sog_src_usdj_sunset_extension_zendesk_20250822",
