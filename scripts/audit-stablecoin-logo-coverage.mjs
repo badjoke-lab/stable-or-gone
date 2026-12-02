@@ -89,6 +89,46 @@ for (const asset of localAssets) {
   } else if (!fs.readFileSync(absolute, 'utf8').includes('<svg')) failures.push(`invalid SVG: ${asset}`);
 }
 for (const collision of ['USX', 'USDX', 'USDN']) if (!resolver.includes(collision)) failures.push(`ambiguous symbol guard missing: ${collision}`);
+// Symbol-fallback safety checks. The audited unique-symbol allow-list is only
+// valid while each listed symbol is held by exactly one canonical asset — the
+// asset the symbol maps to. These checks scan the full canonical corpus
+// (every data/stablecoins*.json record), not only the audited subset derived
+// above, because public detail pages render marks for every canonical record.
+const normalizeLogoKey = (value) => String(value ?? '').trim().toLowerCase();
+const symbolBlock = resolver.match(/const LOGOS_BY_AUDITED_UNIQUE_SYMBOL:[\s\S]*?= \{([\s\S]*?)\n\};/)?.[1] ?? '';
+const symbolTargets = new Map();
+for (const match of symbolBlock.matchAll(/^\s*'([^']+)':\s*LOGOS_BY_SLUG(?:\['([^']+)'\]|\.([A-Za-z0-9_]+))\s*,?$/gm)) {
+  symbolTargets.set(normalizeLogoKey(match[1]), match[2] ?? match[3]);
+}
+if (symbolTargets.size === 0) failures.push('no audited unique-symbol entries parsed from resolver');
+const fullRecordsBySlug = new Map();
+for (const filename of fs.readdirSync(dataDir).filter((name) => /^stablecoins.*\.json$/.test(name)).sort()) {
+  const parsed = JSON.parse(fs.readFileSync(path.join(dataDir, filename), 'utf8'));
+  for (const record of (Array.isArray(parsed) ? parsed : parsed.stablecoins ?? parsed.records ?? parsed.items ?? [])) {
+    if (record && typeof record.slug === 'string') fullRecordsBySlug.set(record.slug, { slug: record.slug, symbol: String(record.symbol ?? '') });
+  }
+}
+if (fullRecordsBySlug.size === 0) failures.push('no canonical stablecoin records discovered in full corpus scan');
+const assetBySlug = new Map(mappings.map((mapping) => [mapping.slug, mapping.asset]));
+const resolveSimulated = (record) => {
+  const bySlug = assetBySlug.get(normalizeLogoKey(record.slug));
+  if (bySlug) return bySlug;
+  const targetSlug = symbolTargets.get(normalizeLogoKey(record.symbol));
+  return targetSlug ? assetBySlug.get(targetSlug) ?? null : null;
+};
+for (const [symbol, targetSlug] of symbolTargets) {
+  const holders = [...fullRecordsBySlug.values()].filter((record) => normalizeLogoKey(record.symbol) === symbol);
+  if (holders.length !== 1) failures.push(`audited unique symbol is not unique in the canonical corpus: ${symbol} held by ${holders.map((holder) => holder.slug).join(', ') || 'none'}`);
+  else if (holders[0].slug !== targetSlug) failures.push(`audited unique symbol resolves to a different asset than its holder: ${symbol} -> ${targetSlug}, held by ${holders[0].slug}`);
+}
+for (const record of fullRecordsBySlug.values()) {
+  const resolved = resolveSimulated(record);
+  if (resolved === null) continue;
+  const decision = decisionBySlug.get(record.slug);
+  if (decision && fallbackTypes.has(decision.mark_type)) failures.push(`fallback-classified record resolves to a logo: ${record.slug} -> ${resolved}`);
+  const targetSlug = symbolTargets.get(normalizeLogoKey(record.symbol));
+  if (!assetBySlug.has(normalizeLogoKey(record.slug)) && targetSlug && targetSlug !== record.slug) failures.push(`record resolves to another asset's logo by symbol: ${record.slug} (symbol ${record.symbol}) -> ${resolved}`);
+}
 const report = {
   schema_version: '3.1',
   generated_at: new Date().toISOString(),

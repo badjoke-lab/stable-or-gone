@@ -103,7 +103,7 @@ const LOGOS_BY_SLUG: Readonly<Record<string, string>> = {
 };
 
 // Symbol fallback is intentionally allow-listed. Ambiguous corpus symbols such as
-// USX, USDX, and USDN must never resolve to a logo by symbol alone.
+// MUSD, USX, USDX, and USDN must never resolve to a logo by symbol alone.
 const LOGOS_BY_AUDITED_UNIQUE_SYMBOL: Readonly<Record<string, string>> = {
   'bean': LOGOS_BY_SLUG['beanstalk-bean'],
   'honey': LOGOS_BY_SLUG['berachain-honey'],
@@ -125,7 +125,6 @@ const LOGOS_BY_AUDITED_UNIQUE_SYMBOL: Readonly<Record<string, string>> = {
   'ist': LOGOS_BY_SLUG['agoric-ist'],
   'lusd': LOGOS_BY_SLUG.lusd,
   'mim': LOGOS_BY_SLUG.mim,
-  'musd': LOGOS_BY_SLUG.musd,
   'ousd': LOGOS_BY_SLUG['origin-dollar'],
   'paxg': LOGOS_BY_SLUG.paxg,
   'pyusd': LOGOS_BY_SLUG.pyusd,
