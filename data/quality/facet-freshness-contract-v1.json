@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "contract_id": "sog_facet_freshness_contract_pr342_v1",
   "status": "canonical_internal_derivation_contract",
-  "as_of_date": "2026-10-30",
-  "review_checkpoint_id": "sog_binance_issuer_freezes_2026_10_30",
+  "as_of_date": "2026-11-30",
+  "review_checkpoint_id": "sog_batch_ao_usdj_canonical_145_2026_11_30",
   "comparison_contract_id": "sog_comparison_readiness_contract_pr336_v1",
   "market_access_governance_id": "sog_market_access_governance_v1_pr341",
   "freshness_states": [
@@ -246,9 +246,9 @@
     }
   ],
   "output_contract": {
-    "asset_count": 144,
+    "asset_count": 145,
     "dimension_count": 19,
-    "cell_count": 2736,
+    "cell_count": 2755,
     "per_asset_per_dimension_required": true,
     "single_composite_score_forbidden": true,
     "public_output": false,

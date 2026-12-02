@@ -1,0 +1,22 @@
+[
+  {
+    "candidate_id": "sog_cand_000147",
+    "proposed_record_id": "sog_st_usdj",
+    "slug": "usdj",
+    "name": "USDJ",
+    "symbol": "USDJ",
+    "aliases": [
+      "USDJ",
+      "JUST Stablecoin",
+      "JUST USDJ"
+    ],
+    "candidate_type": "stablecoin",
+    "asset_class": "stablecoin",
+    "reference_kind": "fiat",
+    "reference_label": "USD",
+    "priority": "P1",
+    "status": "promoted",
+    "target_batch": "batch_ao",
+    "notes": "Promoted from JUST primary announcements establishing the complete USDJ wind-down: Sunset Plan announced May 16, 2025, CDP system permanently decommissioned September 30, 2025, and system shutdown with fixed-rate TRX transition on November 17, 2025; TRONSCAN establishes the TRON mainnet token identity and contract address. Exact launch date, legal issuer entity, final redeemed and remaining balances, and current exchange-channel availability remain explicit unknowns."
+  }
+]

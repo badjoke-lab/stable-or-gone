@@ -1,0 +1,25 @@
+[
+  {
+    "id": "sog_dep_usdj_tron_20261130",
+    "stablecoin_id": "sog_st_usdj",
+    "chain": "TRON",
+    "deployment_type": "historical_protocol_native_token",
+    "token_standard": "TRC-20",
+    "contract_address": "TMwFHYXLJaRUPeW6421aqXL4ZEzPRFGkGT",
+    "status": "terminated",
+    "control_event_ids": [
+      "sog_ev_usdj_shutdown_fixed_rate_transition_20251117"
+    ],
+    "notes": "TRON mainnet USDJ token identity and contract address are confirmed by the TRONSCAN token record cited as evidence. The USDJ system was shut down on November 17, 2025 and the CDP system was decommissioned on September 30, 2025; the contract record is retained as the historical native deployment. No other chain deployment is asserted in this batch.",
+    "evidence_ids": [
+      "sog_src_usdj_tronscan_token_20261130",
+      "sog_src_usdj_sunset_transition_zendesk_20251117"
+    ],
+    "canonicality": "native",
+    "origin_deployment_id": null,
+    "bridge_operator_organization_id": null,
+    "mint_authority_type": "protocol_controlled_minting_terminated",
+    "contract_version": "unknown",
+    "is_primary": true
+  }
+]
