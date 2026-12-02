@@ -149,7 +149,7 @@ const discontinuedRecorded = Number(stats.discontinuation?.recorded?.count ?? 0)
 const discontinuedNotRecorded = Number(stats.discontinuation?.not_recorded_count ?? 0);
 const historicalStatuses = new Set(['inactive', 'terminated', 'migrated', 'rebranded', 'collapsed', 'winding_down']);
 const classificationLifecycleById = new Map((input.classifications ?? []).map((row: any) => [row.id, row.lifecycle_status]));
-const historicalWithoutDiscontinuedDate = (input.stablecoins ?? []).filter((row: any) => historicalStatuses.has(classificationLifecycleById.get(row.id)) && !row.discontinued_date).length;
+const historicalWithoutDiscontinuedDate = (input.stablecoins ?? []).filter((row: any) => historicalStatuses.has(String(classificationLifecycleById.get(row.id) ?? '')) && !row.discontinued_date).length;
 
 const regulatoryTotal = Number(stats.regulatory_events?.total ?? 0);
 const regulatoryShare = Number(stats.regulatory_events?.share_of_all_events ?? 0);
