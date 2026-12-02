@@ -188,6 +188,29 @@ export function buildStatsModel(input, options = {}) {
   const legalClassifications = input.legal_profiles.flatMap((row) => (row.classifications ?? []).map((entry) => entry.classification ?? 'unknown'));
   const profileById = new Map(input.profiles.map((row) => [row.id, row]));
 
+  const discontinuedYears = input.stablecoins
+    .filter((row) => /^\d{4}/.test(row.discontinued_date ?? ''))
+    .map((row) => yearOf(row.discontinued_date));
+  const regulatoryEventTypes = ['regulatory', 'regulatory_action', 'regulatory_settlement'];
+  const regulatoryEvents = input.events.filter((row) => regulatoryEventTypes.includes(row.event_type ?? 'unknown'));
+  const organizationById = new Map(input.organizations.map((row) => [row.id, row]));
+  const issuerAssets = new Map();
+  for (const row of input.stablecoins) {
+    const issuerId = row.issuer_id ?? 'unknown';
+    const bucket = issuerAssets.get(issuerId) ?? [];
+    bucket.push(row);
+    issuerAssets.set(issuerId, bucket);
+  }
+  const multiAssetIssuers = [...issuerAssets.entries()]
+    .filter(([issuerId, rows]) => issuerId !== 'unknown' && rows.length >= 2)
+    .map(([issuerId, rows]) => ({
+      organization_id: issuerId,
+      name: organizationById.get(issuerId)?.name ?? 'Unknown',
+      asset_count: rows.length,
+      lifecycle_statuses: dist(rows.map((row) => classificationById.get(row.id)?.lifecycle_status ?? 'unknown'), rows.length)
+    }))
+    .sort((left, right) => right.asset_count - left.asset_count || left.organization_id.localeCompare(right.organization_id));
+
   const stats = {
     schema_version: '1.0',
     generated_at: generatedAt,
@@ -257,6 +280,29 @@ export function buildStatsModel(input, options = {}) {
     },
     deployments: deploymentStats(input.deployments),
     organizations: organizationStats(input.organizations, input.relationships),
+    discontinuation: {
+      recorded: coverage(discontinuedYears.length, totalAssets),
+      not_recorded_count: totalAssets - discontinuedYears.length,
+      by_year: dist(discontinuedYears, discontinuedYears.length)
+    },
+    regulatory_events: {
+      total: regulatoryEvents.length,
+      share_of_all_events: pct(regulatoryEvents.length, input.events.length),
+      distinct_assets: new Set(regulatoryEvents.map((row) => row.stablecoin_id).filter(Boolean)).size,
+      event_types_included: regulatoryEventTypes,
+      by_type: dist(regulatoryEvents.map((row) => row.event_type ?? 'unknown'), regulatoryEvents.length),
+      by_year: eventYears(regulatoryEvents),
+      undated_count: regulatoryEvents.filter((row) => !/^\d{4}/.test(row.event_date ?? '')).length
+    },
+    multi_asset_issuers: {
+      definition: 'Organizations linked to at least two recorded stable assets through the canonical stablecoin issuer_id field.',
+      organizations_with_recorded_issuer_link: [...issuerAssets.keys()].filter((id) => id !== 'unknown').length,
+      multi_asset_organization_count: multiAssetIssuers.length,
+      single_asset_organization_count: [...issuerAssets.entries()].filter(([id, rows]) => id !== 'unknown' && rows.length === 1).length,
+      assets_without_recorded_issuer: issuerAssets.get('unknown')?.length ?? 0,
+      assets_in_multi_asset_organizations: multiAssetIssuers.reduce((sum, row) => sum + row.asset_count, 0),
+      by_organization: multiAssetIssuers
+    },
     data_quality: qualityStats(input, generatedAt),
     methodology: {
       denominators: {

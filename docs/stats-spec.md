@@ -170,6 +170,16 @@ A monthly presentation may group canonical `event_date` values into `YYYY-MM` bu
 
 Corpus-growth checkpoints do not belong in the primary public Stats narrative; they belong to Registry Health.
 
+### Reviewed expansion: discontinuation, regulatory events, multi-asset issuers (2026-12-01)
+
+Authorized by `config/stats-expansion-2026-12-01-authority.json` as an extension of this existing `/stats/` route (no new route). The three views are deterministic build-time aggregations in the statistics model (`scripts/stats/build-stats-model.mjs`), so the page and `/data/stats.json` read the same values.
+
+1. **Discontinuation by year** (`discontinuation`): the year of the canonical stablecoin `discontinued_date`, counted only for assets that record one. The model reports the recorded count with the full asset denominator, the not-recorded count, and the year distribution over recorded dates only. Assets without a recorded date are never assigned a year. Because some assets with historical or winding-down lifecycle statuses record no `discontinued_date`, this view must be labelled as recorded discontinuations only, not as a complete termination timeline.
+2. **Regulatory events** (`regulatory_events`): canonical material events whose `event_type` belongs to the regulatory category of `config/event-taxonomy.mjs` (`regulatory`, `regulatory_action`, `regulatory_settlement`), aggregated by type and by `event_date` year, with the share of all recorded events, the distinct-asset count, and an explicit unknown-year bucket for undated events. The separate regulatory-notes layer is not counted as events.
+3. **Multi-asset issuers** (`multi_asset_issuers`): organizations linked to at least two recorded assets through the canonical stablecoin `issuer_id` field, with per-organization asset counts and lifecycle-status breakdowns from canonical classifications. The model also reports single-asset issuer counts, assets without a recorded issuer, and the issuer-linked organization count, so issuer counts are not mistaken for the total organization count.
+
+All three views describe this registry's reviewed records only. They must state population, coverage scope, and missing values, and must not be presented as whole-market totals, rankings, scores, or forecasts.
+
 ### Coverage and confidence
 
 The public Stats page keeps a compact, reader-oriented confidence section. Appropriate indicators include:

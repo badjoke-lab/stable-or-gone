@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "authority_id": "sog_stats_expansion_authority_2026_12_01",
+  "status": "approved_bounded_implementation_review_gate",
+  "recorded_at": "2026-12-01",
+  "entry_main_commit": "f058a6aba23d8b1b1aaf99690f5d8172b1351538",
+  "entry_canonical_checkpoint": {
+    "checkpoint_id": "sog_binance_issuer_freezes_2026_10_30",
+    "assets": 144,
+    "organizations": 124,
+    "relationships": 156,
+    "events": 229,
+    "evidence": 658,
+    "deployments": 216,
+    "market_access_records": 17
+  },
+  "purpose": "Authorize one bounded expansion of the existing public /stats/ route with three deterministic analytical views derived only from reviewed canonical data: discontinuation by year, regulatory-event aggregation, and multi-asset issuer status. This authority was approved by the repository owner as an extension of the existing /stats/ route; it does not create a new public route.",
+  "source_specifications": [
+    "AGENTS.md",
+    "docs/spec-governance.md",
+    "docs/stats-spec.md",
+    "docs/quality/stats-expansion-2026-12-01-spec.md",
+    "docs/roadmap-amendments/2026-12-01-stats-expansion-authority.md"
+  ],
+  "authorized_public_files": [
+    "src/pages/stats/index.astro",
+    "scripts/stats/build-stats-model.mjs",
+    "docs/stats-spec.md",
+    "config/stats-expansion-2026-12-01-authority.json",
+    "docs/quality/stats-expansion-2026-12-01-spec.md",
+    "docs/roadmap-amendments/2026-12-01-stats-expansion-authority.md"
+  ],
+  "authorized_views": [
+    {
+      "id": "discontinuation_by_year",
+      "definition": "Year of the canonical stablecoin discontinued_date, counted only for assets that record a discontinued_date. Assets without a recorded discontinued_date are reported as not recorded and are never assigned a year."
+    },
+    {
+      "id": "regulatory_events",
+      "definition": "Canonical material events whose event_type belongs to the regulatory category of config/event-taxonomy.mjs (regulatory, regulatory_action, regulatory_settlement), aggregated by type and by event_date year. Undated events remain in an explicit unknown-year bucket."
+    },
+    {
+      "id": "multi_asset_issuers",
+      "definition": "Canonical organizations linked to at least two recorded stable assets through the stablecoin issuer_id field, with the per-organization asset count and the lifecycle-status breakdown of those assets from canonical classifications."
+    }
+  ],
+  "canonical_boundary": {
+    "canonical_data_change_authorized": false,
+    "schema_or_taxonomy_change_authorized": false,
+    "assets": 144,
+    "organizations": 124,
+    "relationships": 156,
+    "events": 229,
+    "evidence": 658,
+    "deployments": 216,
+    "market_access_records": 17,
+    "expected_canonical_delta": 0
+  },
+  "allowed": [
+    "add deterministic build-time aggregations to the existing statistics model",
+    "extend the existing /stats/ page with the three authorized views",
+    "document the calculation rules in docs/stats-spec.md",
+    "state population, coverage scope, missing values, and review checkpoint on the public page"
+  ],
+  "prohibited": [
+    "new_public_route",
+    "canonical_record_change",
+    "schema_or_taxonomy_change",
+    "ranking",
+    "score",
+    "recommendation",
+    "forecast_or_future_risk_framing",
+    "presenting registry counts as whole-market totals",
+    "assigning a discontinuation year or regulatory classification that canonical data does not record",
+    "registry_health_content_migration_into_stats",
+    "automatic_merge",
+    "automatic_continuation"
+  ],
+  "implementation_boundary": {
+    "current": "REVIEW_GATE",
+    "merge_requires_owner_review": true,
+    "production_change_before_merge": false
+  },
+  "exit": "REVIEW_GATE"
+}
