@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "canonical_records": 144,
+  "canonical_records": 145,
   "direct_logo_records": 101,
-  "neutral_fallback_records": 43,
+  "neutral_fallback_records": 44,
   "display_logo_mark_types": [
     "token_logo",
     "official_product_mark",
@@ -51,6 +51,7 @@
     "stacks-usdcx",
     "universal-usdu",
     "usdh",
+    "usdj",
     "usdkg",
     "usdpt",
     "usdsui",
