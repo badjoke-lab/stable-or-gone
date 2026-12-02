@@ -12,6 +12,8 @@ UI Redesign V4 production cutover: complete via PR #636 / merge 60940f0c1ad1d699
 Public Stats / Registry Health split: complete via PR #653
 Verified production commit after smoke-contract fix: 157ec8c391a9134552c9e0beabb3ff430e867fd6
 Deploy production verification: run #516 / success
+Standing operations authority: config/standing-operations-authority.json (adopted 2026-12-03)
+Routine operations merge mode: conditional autonomous merge under the standing operations authority; its scope, merge conditions, and owner-reserved decisions govern
 Ranking / scoring / recommendation authorized: no
 DNS / Cloudflare account mutation authorized: no
 New GA4 property / Measurement ID creation authorized: no
