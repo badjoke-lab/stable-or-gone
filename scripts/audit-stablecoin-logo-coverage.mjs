@@ -10,17 +10,17 @@ const decisionsPath = path.join(root, 'config/stablecoin-logo-decisions.json');
 const decisionAdditionsPath = path.join(root, 'config/stablecoin-logo-decisions-additions.json');
 const displayPolicyPath = path.join(root, 'config/stablecoin-logo-display-policy.json');
 const outputPath = path.join(root, 'artifacts/stablecoin-logo-coverage.json');
-const registrySourcePaths = [
-  path.join(root, 'src/lib/data/registryBase.ts'),
-  path.join(root, 'src/lib/data/registry.ts')
-];
-const canonicalStablecoinFiles = new Set();
-for (const sourcePath of registrySourcePaths) {
-  const source = fs.readFileSync(sourcePath, 'utf8');
-  for (const match of source.matchAll(/from ['"]\.\.\/\.\.\/\.\.\/data\/(stablecoins[^'"]*\.json)['"]/g)) {
-    canonicalStablecoinFiles.add(match[1]);
-  }
-}
+// The audited set is derived from the canonical stablecoin data files
+// themselves (data/stablecoins*.json), not from the import lists of
+// individual runtime modules. Runtime modules import those files through
+// several layers (registryBase, registry, stablecoinProfiles,
+// batchAjRuntime), so import-based discovery silently misses canonical
+// batches that a module happens not to import. Scanning the canonical
+// data directory covers every canonical record and follows future
+// record growth automatically.
+const canonicalStablecoinFiles = new Set(
+  fs.readdirSync(dataDir).filter((name) => /^stablecoins.*\.json$/.test(name))
+);
 const recordsBySlug = new Map();
 for (const filename of [...canonicalStablecoinFiles].sort()) {
   const parsed = JSON.parse(fs.readFileSync(path.join(dataDir, filename), 'utf8'));
@@ -49,7 +49,7 @@ const researchOnlyAssets = new Set(decisionRecords.filter((record) => fallbackSl
 const expectedCanonicalRecords = Number(displayPolicy.canonical_records);
 const expectedDirectLogoRecords = Number(displayPolicy.direct_logo_records);
 const expectedFallbackRecords = Number(displayPolicy.neutral_fallback_records);
-if (canonicalStablecoinFiles.size === 0) failures.push('no runtime canonical stablecoin source files discovered from registry imports');
+if (canonicalStablecoinFiles.size === 0) failures.push('no canonical stablecoin source files discovered in data directory');
 if (recordsBySlug.size !== expectedCanonicalRecords) failures.push(`expected ${expectedCanonicalRecords} canonical records, found ${recordsBySlug.size}`);
 if (mappings.length !== expectedDirectLogoRecords) failures.push(`expected ${expectedDirectLogoRecords} direct Stablecoin/product logo mappings, found ${mappings.length}`);
 if (fallbackSlugs.size !== expectedFallbackRecords) failures.push(`expected ${expectedFallbackRecords} neutral fallback records, found ${fallbackSlugs.size}`);
