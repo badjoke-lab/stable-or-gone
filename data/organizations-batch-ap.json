@@ -1,0 +1,15 @@
+[
+  {
+    "confidence": "medium",
+    "id": "sog_issuer_elixir",
+    "jurisdiction": "unknown",
+    "last_verified_at": "2026-12-04",
+    "name": "Elixir",
+    "notes": "Canonical organization counterpart to legacy issuer compatibility row sog_issuer_elixir. This does not assert a verified corporate legal person.",
+    "official_url": "https://elixir.xyz/",
+    "organization_type": "issuer",
+    "slug": "elixir",
+    "status": "active",
+    "summary": "Protocol organization behind deUSD and the Elixir network. deUSD was sunset in November 2025 and its holder claims program continues; the organization continues other products, so the organization itself is not recorded as terminated."
+  }
+]

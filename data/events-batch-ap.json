@@ -1,0 +1,30 @@
+[
+  {
+    "confidence": "medium",
+    "description": "deUSD lost its dollar peg after Stream Finance disclosed on November 4, 2025 that an external fund manager had lost approximately $93 million of Stream fund assets and Stream suspended deposits and withdrawals. Stream held roughly 90 percent of the remaining deUSD supply and accounted for the overwhelming share of lending positions backed by deUSD collateral, including an approximately $68 million Morpho loan from Elixir. Contemporaneous market reporting placed deUSD at a few cents on November 6, 2025; no exact terminal price is asserted in this record.",
+    "event_date": "2025-11-06",
+    "event_status_effect": "impaired",
+    "event_type": "depeg",
+    "id": "sog_ev_deusd_depeg_20251106",
+    "impact_level": "critical",
+    "issuer_id": "sog_issuer_elixir",
+    "notes": "Sequence and figures are taken from contemporaneous reporting quoting the Stream and Elixir statements of November 4-6, 2025. The peg failure and the sunset announcement occurred in the same episode and are recorded as separate events.",
+    "source_count": 2,
+    "stablecoin_id": "sog_st_deusd",
+    "title": "deUSD loses its dollar peg after the Stream Finance loss disclosure"
+  },
+  {
+    "confidence": "high",
+    "description": "Elixir announced the deUSD sunset on November 6, 2025. Minting and redemption were disabled, redemptions had been processed for approximately 80 percent of holders other than Stream Finance, a snapshot of remaining balances was taken, and 1:1 USDC claims were opened for deUSD and sdeUSD holders, including affected AMM liquidity providers and lending-market position holders. The issuer documentation states that deUSD holds no value, that the asset has been sunset, and that the claims remain live.",
+    "event_date": "2025-11-06",
+    "event_status_effect": "discontinued",
+    "event_type": "wind_down_and_final_redemption",
+    "id": "sog_ev_deusd_sunset_claims_20251106",
+    "impact_level": "critical",
+    "issuer_id": "sog_issuer_elixir",
+    "notes": "Sunset terms are taken from the Elixir documentation deprecation page and contemporaneous reporting of the November 6, 2025 announcement. Claims completion and final balances are not established; see the batch review gaps.",
+    "source_count": 3,
+    "stablecoin_id": "sog_st_deusd",
+    "title": "Elixir sunsets deUSD and opens 1:1 USDC claims for remaining holders"
+  }
+]

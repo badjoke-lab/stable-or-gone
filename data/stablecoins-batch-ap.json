@@ -1,0 +1,30 @@
+[
+  {
+    "aliases": [
+      "deUSD",
+      "Elixir deUSD"
+    ],
+    "collateral_model": "synthetic_delta_neutral",
+    "confidence": "medium",
+    "discontinued_date": "2025-11-06",
+    "id": "sog_st_deusd",
+    "institutional_redemption": "unknown",
+    "issuer_id": "sog_issuer_elixir",
+    "last_verified_at": "2026-12-04",
+    "launch_date": null,
+    "minimum_redemption": "Not established in the reviewed issuer documentation.",
+    "name": "deUSD",
+    "notes": "Do not confuse deUSD with Stream Finance's xUSD or with the unrelated StraitsX XUSD. deUSD's dollar peg failed in November 2025 and the asset was sunset; the issuer's 1:1 USDC claims program is a wind-down arrangement and is not a continuing U.S. dollar peg. Exact public launch date is not asserted in this batch; the Ethereum token contract was created in July 2024. See the batch review gaps.",
+    "peg_asset": "USD",
+    "redemption_notes": "Following Stream Finance's November 4, 2025 disclosure of an approximately $93 million loss, Elixir disabled deUSD minting and redemption and announced the sunset on November 6, 2025. Redemptions were processed for approximately 80 percent of holders other than Stream, a snapshot of remaining balances was taken, and 1:1 USDC claims were opened for deUSD and sdeUSD holders. The issuer documentation states that deUSD holds no value, that the asset has been sunset, and that the claims remain live.",
+    "redemption_region_notes": "No complete country or eligibility list independently established. Contemporaneous reporting noted that at announcement the claims were not yet available to some holder groups, including deUSD holders on certain other chains and certain AMM or lending positions, while the issuer documentation states affected AMM liquidity providers and lending-market position holders will be able to claim.",
+    "redemption_status": "wind_down_issuer_usdc_claims_open",
+    "reserve_disclosure_status": "partial",
+    "retail_redemption": "issuer_claims_program_subject_to_process",
+    "slug": "deusd",
+    "status": "discontinued",
+    "summary": "deUSD was the fully collateralized, yield-bearing synthetic dollar of the Elixir protocol, backed by a delta-neutral portfolio of liquid staking tokens, ETH funding-rate positions, sUSDS and lending allocations. After Stream Finance disclosed an approximately $93 million loss on November 4, 2025 and suspended withdrawals, Elixir disabled minting and redemption and sunset deUSD on November 6, 2025: redemptions were processed for about 80 percent of holders other than Stream, remaining balances were snapshotted, and 1:1 USDC claims were opened for the remainder.",
+    "symbol": "deUSD",
+    "who_can_redeem": "Protocol minting and redemption ended on November 6, 2025. Under the issuer's claims program, holders of deUSD and sdeUSD in the post-sunset snapshot — including affected AMM liquidity providers and lending-market position holders — can claim 1 USDC per unit through the issuer's claims page. These are issuer-run claims documented as live in the issuer documentation; the program's completion status and any remaining unclaimed balance are not established in this batch."
+  }
+]

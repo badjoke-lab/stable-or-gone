@@ -1,0 +1,15 @@
+[
+  {
+    "id": "sog_st_deusd",
+    "availability": "via_wrapper",
+    "source": "mixed",
+    "accrual": "wrapper_value_increase",
+    "rate": "variable",
+    "related_asset_ids": [],
+    "evidence_ids": [
+      "sog_src_deusd_elixir_docs_about_20261204",
+      "sog_src_deusd_elixir_docs_deprecated_20261204"
+    ],
+    "notes": "While active, deUSD yield accrued through staking into sdeUSD, the wrapper named in the issuer documentation. Income ended at the November 6, 2025 sunset; sdeUSD is not separately registered as a canonical asset in this batch."
+  }
+]

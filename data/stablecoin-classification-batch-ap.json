@@ -1,0 +1,27 @@
+[
+  {
+    "id": "sog_st_deusd",
+    "lifecycle_status": "terminated",
+    "issuance_status": "terminated",
+    "peg_reference": {
+      "kind": "fiat_currency",
+      "asset": "USD",
+      "notes": "deUSD targeted one United States dollar while active. The peg failed in November 2025 and the asset was sunset; the terminated record does not present the former target as a current price commitment."
+    },
+    "backing_types": [
+      "crypto_collateral"
+    ],
+    "stabilization_mechanism": "delta_neutral",
+    "governance_model": "hybrid",
+    "asset_class": "synthetic_dollar",
+    "reference_target": "USD",
+    "redemption_or_exit_model": "protocol_redemption",
+    "yield_or_rebase_profile": {
+      "mode": "variable_rate",
+      "accrual_target": "wrapper_or_rebase_token",
+      "rate_source": "Elixir protocol documentation describing a yield-bearing synthetic dollar; yield accrued through staking into sdeUSD while the asset was active and ended at the November 6, 2025 sunset.",
+      "notes": "deUSD balances did not rebase. The historical yield design does not continue after the sunset."
+    },
+    "classification_notes": "Delta-neutral synthetic dollar backed by stETH and other liquid staking tokens, ETH funding-rate positions, sUSDS and lending allocations. Original redemption was a protocol redemption route; minting and redemption were disabled on November 6, 2025 and the remaining exit is the issuer 1:1 USDC claims program for snapshot balances."
+  }
+]

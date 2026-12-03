@@ -1,30 +1,32 @@
 {
   "schema_version": "1.0",
-  "batch": "batch_ap",
-  "recorded_at": "2026-12-04",
-  "base_checkpoint_id": "sog_batch_ao_usdj_canonical_145_2026_11_30",
-  "base_asset_count": 145,
-  "source_pool": "growth_300_extension_2026_11_30",
-  "duplicate_review": "Full canonical corpus review found no existing deUSD asset, Elixir issuer or Elixir organization record. Stream xUSD was screened separately and is not registered in this batch.",
-  "candidate_pool": [
+  "batch_id": "batch_ap",
+  "reviewed_at": "2026-12-04",
+  "base_canonical_assets": 145,
+  "prescreen_pool": [
     {
-      "name": "Elixir deUSD",
+      "name": "deUSD",
       "symbol": "deUSD",
-      "proposed_record_id": "sog_st_deusd",
+      "issuer_or_operator": "Elixir",
+      "reference": "USD",
       "decision": "promote",
-      "reason": "Terminated synthetic dollar with primary issuer documentation for both its design and its November 6, 2025 sunset and live 1:1 USDC claims program, plus a technical token record and two independent contemporaneous reports for the depeg and sunset sequence."
+      "candidate_id": "sog_cand_000148",
+      "primary_sources": [
+        "https://docs.elixir.xyz/deusd-deprecated",
+        "https://docs.elixir.xyz/",
+        "https://etherscan.io/address/0x15700b564ca08d9439c58ca5053166e8317aa138"
+      ],
+      "reason": "Elixir primary documentation establishes the deUSD design (fully collateralized, yield-bearing synthetic dollar) and its end state: sunset on November 6, 2025 after the Stream Finance loss disclosure, with minting and redemption disabled and 1:1 USDC claims live for remaining holders. The Etherscan token record establishes the Ethereum mainnet token identity and contract address. Exact launch date, legal issuer entity, claims completion and final balances remain explicit unknowns."
+    },
+    {
+      "name": "xUSD",
+      "symbol": "xUSD",
+      "issuer_or_operator": "Stream Finance",
+      "reference": "USD",
+      "decision": "defer",
+      "candidate_id": null,
+      "primary_sources": [],
+      "reason": "Screened as the alternative candidate for this batch. Not promoted here: the batch promotes one asset, and deUSD's primary-documentation basis was stronger in this review. No canonical record is created for xUSD in batch ap."
     }
-  ],
-  "primary_sources": [
-    "https://docs.elixir.xyz/deusd-deprecated",
-    "https://docs.elixir.xyz/",
-    "https://etherscan.io/address/0x15700b564ca08d9439c58ca5053166e8317aa138"
-  ],
-  "supporting_sources": [
-    "https://beincrypto.com/elixir-deusd-stablecoin-collapse-stream-finance-loss/",
-    "https://crypto.news/elixir-retires-deusd-after-streams-93m-loss/"
-  ],
-  "max_new_canonical_assets": 2,
-  "new_canonical_assets": 1,
-  "notes": "Batch ap promotes one asset only. All material claims are bounded by the listed sources; unknowns are recorded in the batch review gaps instead of being converted into assertions."
+  ]
 }

@@ -1,0 +1,33 @@
+[
+  {
+    "id": "sog_st_deusd",
+    "classifications": [
+      {
+        "classification": "protocol_asset",
+        "jurisdiction": null,
+        "effective_from": null,
+        "effective_to": "2025-11-06",
+        "authority_or_basis": "deUSD was a protocol-issued synthetic dollar of the Elixir network, minted against a delta-neutral collateral portfolio and redeemed through the protocol while active. The legal issuer entity and jurisdiction behind the Elixir protocol are not established in the reviewed primary sources, so no statutory token classification or regulated-issuer status is asserted here.",
+        "confidence": "medium",
+        "evidence_ids": [
+          "sog_src_deusd_elixir_docs_about_20261204",
+          "sog_src_deusd_elixir_docs_deprecated_20261204"
+        ]
+      }
+    ],
+    "holder_claim_type": "direct_claim_on_issuer",
+    "claim_against_organization_ids": [
+      "sog_issuer_elixir"
+    ],
+    "reserve_ownership": "protocol_controlled",
+    "reserve_segregation": "not_applicable",
+    "bankruptcy_remoteness": "not_established",
+    "licensed_or_regulated_as": [],
+    "notes": "The direct claim recorded here is bounded to the issuer's announced wind-down claims program: the Elixir documentation states that it is effectuating 1:1 USDC claims for any deUSD or sdeUSD holder, including AMM liquidity providers and lending-market position holders in the post-sunset snapshot. Unlike a CDP borrower releasing their own collateral, this program is an issuer-run payment undertaking toward holders generally. It is not a continuing protocol redemption right — minting and redemption were disabled on November 6, 2025 — and not a statutory redemption right. The legal issuer entity behind the Elixir protocol is not established from the reviewed primary sources, collateral sat in protocol-controlled positions rather than a segregated reserve account, and no bankruptcy-remoteness or licensing claim is established.",
+    "evidence_ids": [
+      "sog_src_deusd_elixir_docs_deprecated_20261204",
+      "sog_src_deusd_elixir_docs_about_20261204",
+      "sog_src_deusd_beincrypto_sunset_report_20251107"
+    ]
+  }
+]

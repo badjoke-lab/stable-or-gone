@@ -42,9 +42,10 @@
     "data/batch-ak-income.json",
     "data/batch-al-income.json",
     "data/batch-am-income.json",
-    "data/batch-ao-income.json"
+    "data/batch-ao-income.json",
+    "data/batch-ap-income.json"
   ],
-  "minimum_count": 145,
+  "minimum_count": 146,
   "loader": "src/lib/data/incomeProfilesV3.ts",
   "loader_export": "getIncomeProfilesV3",
   "validator": "scripts/validate-registry-v3-income-profiles.mjs"

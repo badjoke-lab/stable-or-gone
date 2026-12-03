@@ -1,0 +1,17 @@
+[
+  {
+    "confidence": "medium",
+    "id": "sog_issuer_elixir",
+    "issuer_type": "protocol",
+    "jurisdiction": "unknown",
+    "last_verified_at": "2026-12-04",
+    "name": "Elixir",
+    "notes": "Issuer relationship here is operational/protocol based and does not establish the contractual legal obligor for deUSD holder claims beyond the issuer's announced claims program.",
+    "official_url": "https://elixir.xyz/",
+    "related_stablecoins": [
+      "deusd"
+    ],
+    "slug": "elixir",
+    "summary": "Protocol behind deUSD, described in its documentation as a network built to bring orderbook liquidity to decentralized exchanges, with deUSD as its fully collateralized, yield-bearing synthetic dollar. Elixir sunset deUSD on November 6, 2025 after the Stream Finance loss disclosure and opened 1:1 USDC claims for remaining holders. The legal issuer entity and jurisdiction are not independently established in the reviewed sources."
+  }
+]

@@ -1,0 +1,150 @@
+[
+  {
+    "id": "sog_src_deusd_elixir_docs_deprecated_20261204",
+    "stablecoin_id": "sog_st_deusd",
+    "issuer_id": "sog_issuer_elixir",
+    "event_id": "sog_ev_deusd_sunset_claims_20251106",
+    "source_type": "official_documentation",
+    "title": "deUSD - Deprecated",
+    "url": "https://docs.elixir.xyz/deusd-deprecated",
+    "publisher": "Elixir",
+    "published_at": null,
+    "archived_url": "https://web.archive.org/web/*/https://docs.elixir.xyz/deusd-deprecated",
+    "accessed_at": "2026-12-04",
+    "reliability": "high",
+    "is_primary": true,
+    "claim_scope": "deusd_sunset_no_value_statement_and_live_one_to_one_usdc_claims_for_holders",
+    "stablecoin_ids": [
+      "sog_st_deusd"
+    ],
+    "organization_ids": [
+      "sog_issuer_elixir"
+    ],
+    "claim_scopes": [
+      "lifecycle",
+      "redemption",
+      "current_state"
+    ],
+    "event_ids": [
+      "sog_ev_deusd_sunset_claims_20251106"
+    ]
+  },
+  {
+    "id": "sog_src_deusd_elixir_docs_about_20261204",
+    "stablecoin_id": "sog_st_deusd",
+    "issuer_id": "sog_issuer_elixir",
+    "event_id": null,
+    "source_type": "official_documentation",
+    "title": "About Elixir",
+    "url": "https://docs.elixir.xyz/",
+    "publisher": "Elixir",
+    "published_at": null,
+    "archived_url": "https://web.archive.org/web/*/https://docs.elixir.xyz/",
+    "accessed_at": "2026-12-04",
+    "reliability": "high",
+    "is_primary": true,
+    "claim_scope": "deusd_fully_collateralized_yield_bearing_synthetic_dollar_design",
+    "stablecoin_ids": [
+      "sog_st_deusd"
+    ],
+    "organization_ids": [
+      "sog_issuer_elixir"
+    ],
+    "claim_scopes": [
+      "identity",
+      "backing",
+      "income",
+      "protocol_operator"
+    ],
+    "event_ids": []
+  },
+  {
+    "id": "sog_src_deusd_etherscan_token_20261204",
+    "stablecoin_id": "sog_st_deusd",
+    "issuer_id": "sog_issuer_elixir",
+    "event_id": null,
+    "source_type": "blockchain_explorer",
+    "title": "deUSD token contract on Ethereum",
+    "url": "https://etherscan.io/address/0x15700b564ca08d9439c58ca5053166e8317aa138",
+    "publisher": "Etherscan",
+    "published_at": null,
+    "archived_url": "https://web.archive.org/web/*/https://etherscan.io/address/0x15700b564ca08d9439c58ca5053166e8317aa138",
+    "accessed_at": "2026-12-04",
+    "reliability": "high",
+    "is_primary": false,
+    "claim_scope": "deusd_ethereum_mainnet_token_identity_contract_and_delta_neutral_design",
+    "stablecoin_ids": [
+      "sog_st_deusd"
+    ],
+    "organization_ids": [
+      "sog_issuer_elixir"
+    ],
+    "claim_scopes": [
+      "identity",
+      "backing"
+    ],
+    "event_ids": []
+  },
+  {
+    "id": "sog_src_deusd_beincrypto_sunset_report_20251107",
+    "stablecoin_id": "sog_st_deusd",
+    "issuer_id": "sog_issuer_elixir",
+    "event_id": "sog_ev_deusd_sunset_claims_20251106",
+    "source_type": "news_article",
+    "title": "Elixir Shuts Down deUSD Stablecoin After Stream Finance's $93 Million Loss",
+    "url": "https://beincrypto.com/elixir-deusd-stablecoin-collapse-stream-finance-loss/",
+    "publisher": "BeInCrypto",
+    "published_at": "2025-11-07",
+    "archived_url": null,
+    "accessed_at": "2026-12-04",
+    "reliability": "medium",
+    "is_primary": false,
+    "claim_scope": "stream_loss_disclosure_depeg_and_elixir_sunset_sequence_with_issuer_statements",
+    "stablecoin_ids": [
+      "sog_st_deusd"
+    ],
+    "organization_ids": [
+      "sog_issuer_elixir"
+    ],
+    "claim_scopes": [
+      "event",
+      "lifecycle",
+      "current_state"
+    ],
+    "event_ids": [
+      "sog_ev_deusd_depeg_20251106",
+      "sog_ev_deusd_sunset_claims_20251106"
+    ]
+  },
+  {
+    "id": "sog_src_deusd_cryptonews_sunset_report_20251106",
+    "stablecoin_id": "sog_st_deusd",
+    "issuer_id": "sog_issuer_elixir",
+    "event_id": "sog_ev_deusd_sunset_claims_20251106",
+    "source_type": "news_article",
+    "title": "Elixir retires deUSD after Stream's $93M loss",
+    "url": "https://crypto.news/elixir-retires-deusd-after-streams-93m-loss/",
+    "publisher": "crypto.news",
+    "published_at": null,
+    "archived_url": null,
+    "accessed_at": "2026-12-04",
+    "reliability": "medium",
+    "is_primary": false,
+    "claim_scope": "elixir_retirement_announcement_redemption_halt_eighty_percent_repaid_and_claims_terms",
+    "stablecoin_ids": [
+      "sog_st_deusd"
+    ],
+    "organization_ids": [
+      "sog_issuer_elixir"
+    ],
+    "claim_scopes": [
+      "event",
+      "lifecycle",
+      "redemption"
+    ],
+    "event_ids": [
+      "sog_ev_deusd_depeg_20251106",
+      "sog_ev_deusd_sunset_claims_20251106"
+    ]
+  }
+]

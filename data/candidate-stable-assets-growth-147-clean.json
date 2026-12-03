@@ -1,14 +1,21 @@
 [
   {
     "candidate_id": "sog_cand_000148",
-    "source_pool": "growth_300_extension_2026_11_30",
-    "candidate_name": "Elixir deUSD",
-    "candidate_symbol": "deUSD",
     "proposed_record_id": "sog_st_deusd",
-    "review_status": "promoted",
+    "slug": "deusd",
+    "name": "deUSD",
+    "symbol": "deUSD",
+    "aliases": [
+      "deUSD",
+      "Elixir deUSD"
+    ],
+    "candidate_type": "stablecoin",
+    "asset_class": "stablecoin",
+    "reference_kind": "fiat",
+    "reference_label": "USD",
+    "priority": "P1",
+    "status": "promoted",
     "target_batch": "batch_ap",
-    "evidence_basis": "primary_issuer_documentation_and_technical_record",
-    "identity_review": "No existing canonical deUSD or Elixir record was present in the 145-asset corpus. The similarly named Stream xUSD is a different asset and the existing StraitsX XUSD record is unrelated.",
-    "notes": "Promoted in batch ap under the standing operations authority. Bounded record: exact launch date, legal issuer entity, claims completion and final balances remain explicit unknowns."
+    "notes": "Promoted from primary Elixir documentation establishing the deUSD design and its end state: minting and redemption disabled and the asset sunset on November 6, 2025, with 1:1 USDC claims live for remaining holders; the Etherscan token record establishes the Ethereum mainnet token identity and contract address. Exact launch date, legal issuer entity, claims completion and final balances remain explicit unknowns."
   }
 ]

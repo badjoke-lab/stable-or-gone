@@ -1,0 +1,33 @@
+[
+  {
+    "event_detail_kind": "other",
+    "evidence_ids": [
+      "sog_src_deusd_beincrypto_sunset_report_20251107",
+      "sog_src_deusd_cryptonews_sunset_report_20251106"
+    ],
+    "id": "sog_ev_deusd_depeg_20251106",
+    "subject_organization_ids": [
+      "sog_issuer_elixir"
+    ],
+    "subject_stablecoin_ids": [
+      "sog_st_deusd"
+    ],
+    "title": "deUSD depeg following the Stream Finance loss disclosure and withdrawal suspension"
+  },
+  {
+    "event_detail_kind": "other",
+    "evidence_ids": [
+      "sog_src_deusd_elixir_docs_deprecated_20261204",
+      "sog_src_deusd_beincrypto_sunset_report_20251107",
+      "sog_src_deusd_cryptonews_sunset_report_20251106"
+    ],
+    "id": "sog_ev_deusd_sunset_claims_20251106",
+    "subject_organization_ids": [
+      "sog_issuer_elixir"
+    ],
+    "subject_stablecoin_ids": [
+      "sog_st_deusd"
+    ],
+    "title": "deUSD sunset with minting and redemption disabled and 1:1 USDC claims opened"
+  }
+]

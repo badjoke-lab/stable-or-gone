@@ -1,0 +1,25 @@
+[
+  {
+    "id": "sog_dep_deusd_ethereum_20261204",
+    "stablecoin_id": "sog_st_deusd",
+    "chain": "Ethereum",
+    "deployment_type": "historical_protocol_native_token",
+    "token_standard": "ERC-20",
+    "contract_address": "0x15700B564Ca08D9439C58cA5053166E8317aa138",
+    "status": "terminated",
+    "control_event_ids": [
+      "sog_ev_deusd_sunset_claims_20251106"
+    ],
+    "notes": "Ethereum mainnet deUSD token identity and contract address are confirmed by the Etherscan token record cited as evidence; the contract was created in July 2024 as an upgradeable proxy. Minting and redemption were disabled at the November 6, 2025 sunset; the contract record is retained as the historical native deployment. No other chain deployment is asserted in this batch.",
+    "evidence_ids": [
+      "sog_src_deusd_etherscan_token_20261204",
+      "sog_src_deusd_elixir_docs_deprecated_20261204"
+    ],
+    "canonicality": "native",
+    "origin_deployment_id": null,
+    "bridge_operator_organization_id": null,
+    "mint_authority_type": "protocol_controlled_minting_terminated",
+    "contract_version": "unknown",
+    "is_primary": true
+  }
+]
