@@ -168,7 +168,8 @@ async function checkOnce() {
 
   const combinedHtml = [homeText, stablecoinsText, organizationsText, eventsText].join('\n');
   for (const marker of ['Issuer records 16', 'Stablecoins linked 20', '23 of 23 events', 'Events 23']) {
-    assert(!combinedHtml.includes(marker), `legacy production marker remains: ${marker}`);
+    const markerPattern = new RegExp(marker.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![0-9])');
+    assert(!markerPattern.test(combinedHtml), `legacy production marker remains: ${marker}`);
   }
 
   assert(llmsText.includes('/data/manifest.json'), 'llms.txt manifest route missing');
