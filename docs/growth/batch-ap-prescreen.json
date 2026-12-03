@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "batch": "batch_ap",
+  "recorded_at": "2026-12-04",
+  "base_checkpoint_id": "sog_batch_ao_usdj_canonical_145_2026_11_30",
+  "base_asset_count": 145,
+  "source_pool": "growth_300_extension_2026_11_30",
+  "duplicate_review": "Full canonical corpus review found no existing deUSD asset, Elixir issuer or Elixir organization record. Stream xUSD was screened separately and is not registered in this batch.",
+  "candidate_pool": [
+    {
+      "name": "Elixir deUSD",
+      "symbol": "deUSD",
+      "proposed_record_id": "sog_st_deusd",
+      "decision": "promote",
+      "reason": "Terminated synthetic dollar with primary issuer documentation for both its design and its November 6, 2025 sunset and live 1:1 USDC claims program, plus a technical token record and two independent contemporaneous reports for the depeg and sunset sequence."
+    }
+  ],
+  "primary_sources": [
+    "https://docs.elixir.xyz/deusd-deprecated",
+    "https://docs.elixir.xyz/",
+    "https://etherscan.io/address/0x15700b564ca08d9439c58ca5053166e8317aa138"
+  ],
+  "supporting_sources": [
+    "https://beincrypto.com/elixir-deusd-stablecoin-collapse-stream-finance-loss/",
+    "https://crypto.news/elixir-retires-deusd-after-streams-93m-loss/"
+  ],
+  "max_new_canonical_assets": 2,
+  "new_canonical_assets": 1,
+  "notes": "Batch ap promotes one asset only. All material claims are bounded by the listed sources; unknowns are recorded in the batch review gaps instead of being converted into assertions."
+}
