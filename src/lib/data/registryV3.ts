@@ -55,6 +55,7 @@ import legalProfilesGrowthAK from '../../../data/ak-legal.json';
 import legalProfilesGrowthAL from '../../../data/al-legal.json';
 import legalProfilesGrowthAM from '../../../data/am-legal.json';
 import legalProfilesGrowthAO from '../../../data/ao-legal.json';
+import legalProfilesGrowthAP from '../../../data/ap-legal.json';
 import stableAssetRelationshipsData from '../../../data/stable-asset-relationships-v3.json';
 import stableAssetRelationshipsBatchH from '../../../data/stable-asset-relationships-v3-batch-h.json';
 import stableAssetRelationshipsPr358 from '../../../data/stable-asset-relationships-v3-pr358.json';
@@ -94,6 +95,7 @@ import reserveComponentsBatchAK from '../../../data/batch-ak-components.json';
 import reserveComponentsBatchAL from '../../../data/batch-al-components.json';
 import reserveComponentsBatchAM from '../../../data/batch-am-components.json';
 import reserveComponentsBatchAO from '../../../data/batch-ao-components.json';
+import reserveComponentsBatchAP from '../../../data/batch-ap-components.json';
 import { getDeployments } from './registry';
 import type { DeploymentRow } from './registry';
 import type {
@@ -119,7 +121,7 @@ const legalProfiles = [
   ...legalProfilesGrowthAB, ...legalProfilesGrowthAC, ...legalProfilesGrowthAD, ...legalProfilesGrowthAE,
   ...legalProfilesGrowthAF, ...legalProfilesGrowthAG, ...legalProfilesGrowthAH, ...legalProfilesGrowthAI,
   ...legalProfilesGrowthAJ, ...legalProfilesGrowthAK, ...legalProfilesGrowthAL, ...legalProfilesGrowthAM,
-  ...legalProfilesGrowthAO,
+  ...legalProfilesGrowthAO, ...legalProfilesGrowthAP,
 ] as LegalProfileV3[];
 
 const stableAssetRelationships = [
@@ -137,7 +139,7 @@ const reserveComponents = [
   ...reserveComponentsBatchAC, ...reserveComponentsBatchAD, ...reserveComponentsBatchAE, ...reserveComponentsBatchAF,
   ...reserveComponentsBatchAG, ...reserveComponentsBatchAH, ...reserveComponentsBatchAI, ...reserveComponentsBatchAJ,
   ...reserveComponentsBatchAK, ...reserveComponentsBatchAL, ...reserveComponentsBatchAM,
-  ...reserveComponentsBatchAO,
+  ...reserveComponentsBatchAO, ...reserveComponentsBatchAP,
 ] as ReserveComponentV3[];
 
 export type DeploymentV3View = DeploymentRow & DeploymentV3Fields & {

@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "canonical_records": 145,
+  "canonical_records": 146,
   "direct_logo_records": 101,
-  "neutral_fallback_records": 44,
+  "neutral_fallback_records": 45,
   "display_logo_mark_types": [
     "token_logo",
     "official_product_mark",
@@ -29,6 +29,7 @@
     "coins-phpc",
     "decibel-usdcbl",
     "deel-dlusd",
+    "deusd",
     "dynamic-set-dollar",
     "eurau",
     "eurxt",

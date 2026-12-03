@@ -60,7 +60,8 @@
       "data/ak-legal.json",
       "data/al-legal.json",
       "data/am-legal.json",
-      "data/ao-legal.json"
+      "data/ao-legal.json",
+      "data/ap-legal.json"
     ],
     "stable_asset_relationships": [
       "data/stable-asset-relationships-v3.json",
@@ -103,13 +104,14 @@
       "data/batch-ak-components.json",
       "data/batch-al-components.json",
       "data/batch-am-components.json",
-      "data/batch-ao-components.json"
+      "data/batch-ao-components.json",
+      "data/batch-ap-components.json"
     ]
   },
   "minimum_counts": {
-    "legal_profiles": 145,
+    "legal_profiles": 146,
     "stable_asset_relationships": 5,
-    "reserve_components": 182
+    "reserve_components": 183
   },
   "loader": "src/lib/data/registryV3.ts",
   "validator": "scripts/validate-registry-v3-foundation.mjs"

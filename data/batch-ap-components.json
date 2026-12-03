@@ -1,0 +1,22 @@
+[
+  {
+    "id": "sog_rc_deusd_delta_neutral_portfolio_20261204",
+    "stablecoin_id": "sog_st_deusd",
+    "reserve_report_id": null,
+    "asset_category": "crypto_collateral",
+    "asset_label": "Delta-neutral collateral portfolio (liquid staking tokens, ETH funding-rate positions, sUSDS and lending allocations)",
+    "share_percent": null,
+    "amount_text": "Backing combined stETH and ETH delta-neutral funding-rate positions with sUSDS and lending allocations. Contemporaneous reporting attributed about 65 percent of backing to the Stream Finance lending exposure at the sunset. No audited final composition or final balance is asserted in this batch.",
+    "currency": "USD",
+    "liquidity_class": "unknown",
+    "maturity_bucket": "unknown",
+    "custodian_organization_id": null,
+    "as_of_date": "2025-11-06",
+    "confidence": "low",
+    "evidence_ids": [
+      "sog_src_deusd_elixir_docs_about_20261204",
+      "sog_src_deusd_etherscan_token_20261204"
+    ],
+    "notes": "No allocation percentage beyond the reported Stream exposure share and no final balance is inferred. The component describes the portfolio as documented at the sunset, not a current reserve."
+  }
+]

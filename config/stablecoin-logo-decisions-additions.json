@@ -382,18 +382,32 @@
       "transformation": "none"
     },
     {
-          "slug": "usdj",
-          "name": "USDJ",
-          "symbol": "USDJ",
-          "decision": "neutral_fallback",
-          "mark_type": "official_issuer_mark",
-          "asset_path": null,
-          "source_page": null,
-          "source_asset_url": null,
-          "source_class": "canonical_intake_no_token_specific_local_mark_recorded",
-          "identity_basis": "canonical slug, stablecoin name, and symbol from data/stablecoins-batch-ao.json",
-          "evidence": "No token-specific local logo decision was recorded when USDJ entered the canonical registry in record-growth batch ao; no slug-level mapping exists in src/utils/stablecoinLogo.ts and no local logo asset is assigned to this slug in public/stablecoin-logos. Retain the neutral monogram fallback rather than substituting an issuer, project, or directory mark.",
-          "transformation": "none"
+      "slug": "usdj",
+      "name": "USDJ",
+      "symbol": "USDJ",
+      "decision": "neutral_fallback",
+      "mark_type": "official_issuer_mark",
+      "asset_path": null,
+      "source_page": null,
+      "source_asset_url": null,
+      "source_class": "canonical_intake_no_token_specific_local_mark_recorded",
+      "identity_basis": "canonical slug, stablecoin name, and symbol from data/stablecoins-batch-ao.json",
+      "evidence": "No token-specific local logo decision was recorded when USDJ entered the canonical registry in record-growth batch ao; no slug-level mapping exists in src/utils/stablecoinLogo.ts and no local logo asset is assigned to this slug in public/stablecoin-logos. Retain the neutral monogram fallback rather than substituting an issuer, project, or directory mark.",
+      "transformation": "none"
+    },
+    {
+      "slug": "deusd",
+      "name": "deUSD",
+      "symbol": "deUSD",
+      "decision": "neutral_fallback",
+      "mark_type": "official_issuer_mark",
+      "asset_path": null,
+      "source_page": null,
+      "source_asset_url": null,
+      "source_class": "canonical_intake_no_token_specific_local_mark_recorded",
+      "identity_basis": "canonical slug, stablecoin name, and symbol from data/stablecoins-batch-ap.json",
+      "evidence": "No token-specific local logo decision was recorded when deUSD entered the canonical registry in record-growth batch ap; no slug-level mapping exists in src/utils/stablecoinLogo.ts and no local logo asset is assigned to this slug in public/stablecoin-logos. Retain the neutral monogram fallback rather than substituting an issuer, project, or directory mark.",
+      "transformation": "none"
     }
   ]
 }

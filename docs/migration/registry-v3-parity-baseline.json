@@ -1,41 +1,41 @@
 {
   "schema_version": "3.0-parity-baseline",
   "status": "current",
-  "baseline_id": "sog_registry_v3_parity_batch_ao_145_assets_2026_11_30",
-  "recorded_at": "2026-11-30",
-  "data_checkpoint_commit": "agent01/sog-usdj-batch-ao",
-  "source_baseline_id": "sog_registry_v3_parity_binance_issuer_freezes_2026_10_30",
-  "canonical_checkpoint_id": "sog_batch_ao_usdj_canonical_145_2026_11_30",
+  "baseline_id": "sog_registry_v3_parity_batch_ap_146_assets_2026_12_04",
+  "recorded_at": "2026-12-04",
+  "data_checkpoint_commit": "agent01/sog-deusd-batch-ap",
+  "source_baseline_id": "sog_registry_v3_parity_batch_ao_145_assets_2026_11_30",
+  "canonical_checkpoint_id": "sog_batch_ap_deusd_canonical_146_2026_12_04",
   "v2_composed_baseline": "docs/migration/registry-v2-baseline.json",
   "v3_foundation": "docs/migration/registry-v3-foundation.json",
   "v3_income_profiles": "docs/migration/registry-v3-income-profiles.json",
   "expected_v2_counts": {
-    "stablecoins": 145,
-    "organizations": 125,
-    "relationships": 157,
-    "classifications": 145,
-    "profiles": 145,
-    "events": 232,
-    "event_details": 232,
-    "evidence": 664,
-    "evidence_relations": 664,
+    "stablecoins": 146,
+    "organizations": 126,
+    "relationships": 158,
+    "classifications": 146,
+    "profiles": 146,
+    "events": 234,
+    "event_details": 234,
+    "evidence": 669,
+    "evidence_relations": 669,
     "reserve_reports": 131,
-    "known_unknowns": 384,
+    "known_unknowns": 385,
     "regulatory_notes": 9,
-    "deployments": 217
+    "deployments": 218
   },
   "expected_v3_counts": {
-    "legal_profiles": 145,
+    "legal_profiles": 146,
     "stable_asset_relationships": 5,
-    "reserve_components": 182,
-    "income_profiles": 145,
-    "deployment_view": 217
+    "reserve_components": 183,
+    "income_profiles": 146,
+    "deployment_view": 218
   },
   "expected_v3_coverage": {
-    "legal_profiles": 145,
-    "income_profiles": 145,
-    "reserve_component_assets": 145,
-    "deployment_view_assets": 139
+    "legal_profiles": 146,
+    "income_profiles": 146,
+    "reserve_component_assets": 146,
+    "deployment_view_assets": 140
   },
   "machine_readable_contract": {
     "schema_version": "1.0.0",
@@ -55,5 +55,5 @@
   },
   "audit_report": "docs/audits/registry-v2-v3-machine-readable-parity-100-assets.md",
   "validator": "scripts/validate-registry-v2-v3-machine-readable-parity.mjs",
-  "notes": "Batch ao parity baseline advances canonical coverage from 144 to 145 assets with JUST USDJ, recorded as a terminated historical asset. A new JUST organization, three wind-down events, six primary evidence records and one historical TRON deployment advance deployment coverage to 139 canonical assets; exact launch date, legal issuer entity and final balances remain explicit unknowns. Promotion is pending the owner's reviewed authority and merge decisions under the review gate."
+  "notes": "Batch ap parity baseline advances canonical coverage from 145 to 146 assets with Elixir deUSD, recorded as a terminated synthetic dollar. A new Elixir organization, two November 2025 events, five evidence records and one historical Ethereum deployment advance deployment coverage to 140 canonical assets; exact launch date, legal issuer entity, claims completion and final balances remain explicit unknowns. Promotion proceeds under the standing operations authority adopted in PR #698."
 }

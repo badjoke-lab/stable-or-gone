@@ -1,0 +1,12 @@
+[
+  {
+    "description": "The exact public launch date of deUSD (the Ethereum token contract was created in July 2024 and secondary reporting describes a mid-2024 launch), the legal issuer entity and jurisdiction behind the Elixir protocol, the completion status of the 1:1 USDC claims program together with total claimed and remaining unclaimed balances, and the final recovery terms for lending-market positions affected by the Stream Finance loan — including a reported pro-rata recovery portal for Euler and Morpho lenders in March 2026 — are not independently established in this batch. sdeUSD, the staked wrapper named in the issuer claims documentation, is not separately registered as a canonical asset in this batch, and non-Ethereum deployments mentioned in contemporaneous reporting are not registered.",
+    "id": "sog_ku_elixir_deusd_launch_issuer_final_state_20261204",
+    "issuer_id": "sog_issuer_elixir",
+    "last_checked_at": "2026-12-04",
+    "notes": "Require first-party issuer statements, live contract verification, or independently verifiable claims evidence before asserting launch dates, legal obligor identity, claims completion or final balances.",
+    "severity": "high",
+    "stablecoin_id": "sog_st_deusd",
+    "topic": "launch_date_legal_issuer_claims_completion_and_final_balances"
+  }
+]

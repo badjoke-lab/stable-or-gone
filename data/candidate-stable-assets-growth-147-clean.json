@@ -1,0 +1,21 @@
+[
+  {
+    "candidate_id": "sog_cand_000148",
+    "proposed_record_id": "sog_st_deusd",
+    "slug": "deusd",
+    "name": "deUSD",
+    "symbol": "deUSD",
+    "aliases": [
+      "deUSD",
+      "Elixir deUSD"
+    ],
+    "candidate_type": "stablecoin",
+    "asset_class": "stablecoin",
+    "reference_kind": "fiat",
+    "reference_label": "USD",
+    "priority": "P1",
+    "status": "promoted",
+    "target_batch": "batch_ap",
+    "notes": "Promoted from primary Elixir documentation establishing the deUSD design and its end state: minting and redemption disabled and the asset sunset on November 6, 2025, with 1:1 USDC claims live for remaining holders; the Etherscan token record establishes the Ethereum mainnet token identity and contract address. Exact launch date, legal issuer entity, claims completion and final balances remain explicit unknowns."
+  }
+]

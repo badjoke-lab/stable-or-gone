@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "status": "batch_ao_canonical_promotion",
+  "status": "batch_ap_canonical_promotion",
   "candidate_files": [
     "data/candidate-stable-assets.json",
     "data/candidate-stable-assets-growth-70.json",
@@ -28,11 +28,12 @@
     "data/candidate-stable-assets-growth-143-clean.json",
     "data/candidate-stable-assets-growth-144-clean.json",
     "data/candidate-stable-assets-growth-145-clean.json",
-    "data/candidate-stable-assets-growth-146-clean.json"
+    "data/candidate-stable-assets-growth-146-clean.json",
+    "data/candidate-stable-assets-growth-147-clean.json"
   ],
   "protected_minimums": {
-    "total_candidates": 147,
-    "promoted_candidates": 145,
+    "total_candidates": 148,
+    "promoted_candidates": 146,
     "pending_candidates": 2
   },
   "planned_batches": {

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "sog_st_deusd",
+    "redemption_profile": {
+      "as_of_date": "2026-12-04",
+      "confidence": "medium",
+      "eligible_parties": "deUSD and sdeUSD holders in the post-sunset snapshot, including affected AMM liquidity providers and lending-market position holders, under the issuer claims program.",
+      "evidence_ids": [
+        "sog_src_deusd_elixir_docs_deprecated_20261204",
+        "sog_src_deusd_beincrypto_sunset_report_20251107",
+        "sog_src_deusd_cryptonews_sunset_report_20251106"
+      ],
+      "fee_text": "Not established in the reviewed issuer documentation.",
+      "institutional_access": "unknown",
+      "jurisdiction_restrictions": [
+        "jurisdiction_and_current_eligibility_unverified"
+      ],
+      "minimum_amount_text": "Not established in the reviewed issuer documentation.",
+      "retail_access": "issuer_claims_program_documented_availability_not_transaction_tested",
+      "settlement_asset": "USDC at 1:1 per deUSD or sdeUSD unit under the issuer claims program",
+      "settlement_time_text": "Protocol minting and redemption were disabled on November 6, 2025. The claims program is documented as live in the issuer documentation as of this batch; no end date for the claims program is stated in the reviewed documentation.",
+      "status": "wind_down"
+    },
+    "reserve_profile": {
+      "as_of_date": "2026-12-04",
+      "backing_types": [
+        "crypto_collateral"
+      ],
+      "confidence": "low",
+      "disclosure_status": "partial",
+      "evidence_ids": [
+        "sog_src_deusd_elixir_docs_about_20261204",
+        "sog_src_deusd_beincrypto_sunset_report_20251107"
+      ],
+      "latest_report_id": null,
+      "summary": "deUSD was backed by a delta-neutral portfolio combining stETH and other liquid staking tokens, ETH funding-rate positions, sUSDS and lending allocations. Contemporaneous reporting attributed about 65 percent of backing to the Stream Finance exposure held as a Morpho loan at the time of the sunset, and Stream did not repay or close those positions. No independent attestation of the final reserve position was identified in this batch, and final balances remain unknown."
+    }
+  }
+]
