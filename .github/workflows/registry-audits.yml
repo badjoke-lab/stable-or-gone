@@ -30,6 +30,8 @@ jobs:
         run: npm run validate:data
       - name: Audit stablecoin logo coverage
         run: node scripts/audit-stablecoin-logo-coverage.mjs
+      - name: Stablecoin logo symbol collision regression tests
+        run: node scripts/test-stablecoin-logo-symbol-collisions.mjs
       - name: Validate classifications
         run: npm run validate:classification
       - name: Validate profiles
