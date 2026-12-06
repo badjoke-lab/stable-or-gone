@@ -17,7 +17,7 @@
     "evidence_relations": 669,
     "reserve_reports": 131,
     "known_unknowns": 385,
-    "regulatory_notes": 9,
+    "regulatory_notes": 10,
     "deployments": 218
   },
   "expected_v3_counts": {
@@ -38,7 +38,7 @@
     "evidence_relations": 669,
     "reserve_reports": 131,
     "known_unknowns": 385,
-    "regulatory_notes": 9,
+    "regulatory_notes": 10,
     "deployments": 218
   },
   "expected_route_counts": {

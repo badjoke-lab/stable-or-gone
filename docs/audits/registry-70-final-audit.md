@@ -31,7 +31,7 @@
 | evidence | 669 |
 | reserve_reports | 131 |
 | known_unknowns | 385 |
-| regulatory_notes | 9 |
+| regulatory_notes | 10 |
 | deployments | 218 |
 | legal_profiles | 146 |
 | stable_asset_relationships | 5 |
