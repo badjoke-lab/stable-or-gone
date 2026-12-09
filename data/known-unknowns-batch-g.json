@@ -88,5 +88,15 @@
     "severity": "high",
     "last_checked_at": "2026-06-25",
     "notes": "A successor lending product is not automatically a USK token migration."
+  },
+  {
+    "id": "sog_ku_djed_winddown_allocation_20261208",
+    "stablecoin_id": "sog_st_djed",
+    "issuer_id": "sog_issuer_coti",
+    "topic": "post_winddown_remaining_funds_allocation",
+    "description": "COTI stated that all remaining funds will be allocated to outstanding DJED and SHEN holders once the wind-down is complete, with further details at a later stage. The allocation method, eligibility snapshot, claim process and timing had not been published as of 2026-12-08.",
+    "severity": "high",
+    "last_checked_at": "2026-12-08",
+    "notes": "Verify the December 31, 2026 service end and any allocation announcement before recording a discontinued date or final holder outcome."
   }
 ]

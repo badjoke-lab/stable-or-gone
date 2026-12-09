@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "contract_id": "sog_facet_freshness_contract_pr342_v1",
   "status": "canonical_internal_derivation_contract",
-  "as_of_date": "2026-12-04",
+  "as_of_date": "2026-12-08",
   "review_checkpoint_id": "sog_batch_ap_deusd_canonical_146_2026_12_04",
   "comparison_contract_id": "sog_comparison_readiness_contract_pr336_v1",
   "market_access_governance_id": "sog_market_access_governance_v1_pr341",
