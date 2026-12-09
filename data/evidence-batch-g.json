@@ -574,5 +574,98 @@
       "hay_contract_lineage"
     ],
     "notes": "Official contract list links lisUSD to proxy 0x0782b6d8c4551b9760e74c0545a9bcd90bdc41e5 while retaining HayJoin terminology."
+  },
+  {
+    "id": "sog_src_djed_winddown_coti_20261117",
+    "stablecoin_id": "sog_st_djed",
+    "issuer_id": "sog_issuer_coti",
+    "event_id": "sog_ev_djed_winddown_announced_20261117",
+    "source_type": "official_statement",
+    "title": "COTI Ops Update: DJED and SHEN wind-down",
+    "url": "https://t.me/cotichannel/3266",
+    "publisher": "COTI Official News",
+    "published_at": "2026-11-17",
+    "archived_url": "https://web.archive.org/web/*/https://t.me/cotichannel/3266",
+    "accessed_at": "2026-12-08",
+    "reliability": "high",
+    "claim_scope": "wind_down_announcement",
+    "stablecoin_ids": [
+      "sog_st_djed"
+    ],
+    "organization_ids": [
+      "sog_issuer_coti"
+    ],
+    "event_ids": [
+      "sog_ev_djed_winddown_announced_20261117"
+    ],
+    "claim_scopes": [
+      "wind_down_date",
+      "redemption_deadline",
+      "reserve_ratio_condition",
+      "holder_action",
+      "remaining_funds_allocation"
+    ],
+    "notes": "First-party COTI announcement: DJED and SHEN services wind down on December 31, 2026 at 23:59 UTC; redeem into ADA before then subject to the reserve ratio; protocol maintained until December 31; remaining funds to be allocated to outstanding holders after completion."
+  },
+  {
+    "id": "sog_src_djed_winddown_altcoinbuzz_20261130",
+    "stablecoin_id": "sog_st_djed",
+    "issuer_id": "sog_issuer_coti",
+    "event_id": "sog_ev_djed_winddown_announced_20261117",
+    "source_type": "news_report",
+    "title": "Cardano's DJED Stablecoin Shuts Down on 31 December",
+    "url": "https://www.altcoinbuzz.io/cardano-s-djed-stablecoin-shuts-down-on-31-december",
+    "publisher": "Altcoin Buzz",
+    "published_at": "2026-11-30",
+    "archived_url": "https://web.archive.org/web/*/https://www.altcoinbuzz.io/cardano-s-djed-stablecoin-shuts-down-on-31-december",
+    "accessed_at": "2026-12-08",
+    "reliability": "medium",
+    "claim_scope": "wind_down_reporting",
+    "stablecoin_ids": [
+      "sog_st_djed"
+    ],
+    "organization_ids": [
+      "sog_issuer_coti"
+    ],
+    "event_ids": [
+      "sog_ev_djed_winddown_announced_20261117"
+    ],
+    "claim_scopes": [
+      "wind_down_date",
+      "redemption_route",
+      "reserve_ratio_context",
+      "unpublished_payout_rules"
+    ],
+    "notes": "Contemporary reporting of the COTI announcement, including the reserve-ratio context and that payout rules for remaining funds had not been published. Secondary source; material dates follow the COTI statement."
+  },
+  {
+    "id": "sog_src_djed_winddown_liqwid_20261201",
+    "stablecoin_id": "sog_st_djed",
+    "issuer_id": "sog_issuer_coti",
+    "event_id": "sog_ev_djed_winddown_announced_20261117",
+    "source_type": "governance_proposal",
+    "title": "Proposal: Migration of Djed Deposits and Loans to an Alternative Stablecoin",
+    "url": "https://gov.liqwid.finance/t/proposal-migration-of-djed-deposits-and-loans-to-an-alternative-stablecoin/2037",
+    "publisher": "Liqwid Governance Forum",
+    "published_at": "2026-12-01",
+    "archived_url": "https://web.archive.org/web/*/https://gov.liqwid.finance/t/proposal-migration-of-djed-deposits-and-loans-to-an-alternative-stablecoin/2037",
+    "accessed_at": "2026-12-08",
+    "reliability": "medium",
+    "claim_scope": "wind_down_impact",
+    "stablecoin_ids": [
+      "sog_st_djed"
+    ],
+    "organization_ids": [
+      "sog_issuer_coti"
+    ],
+    "event_ids": [
+      "sog_ev_djed_winddown_announced_20261117"
+    ],
+    "claim_scopes": [
+      "announcement_date",
+      "shutdown_date",
+      "lending_market_impact"
+    ],
+    "notes": "Third-party governance proposal confirming the November 17, 2026 COTI deprecation announcement and December 31, 2026 shutdown from the perspective of an affected Cardano lending market."
   }
 ]

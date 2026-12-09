@@ -32,10 +32,12 @@
     "canonicality": "native",
     "is_primary": true,
     "mint_authority_type": "reserve_ratio_protocol",
-    "notes": "Native Cardano Djed asset; policy ID normalization remains pending.",
+    "notes": "Native Cardano Djed asset; policy ID normalization remains pending. COTI announced DJED and SHEN services wind down on 2026-12-31 at 23:59 UTC, with protocol redemption into ADA open until then. Deployment status remains active until the service end is verified.",
     "evidence_ids": [
       "sog_src_djed_home_batch_g",
-      "sog_src_djed_launch_batch_g"
+      "sog_src_djed_launch_batch_g",
+      "sog_src_djed_winddown_coti_20261117",
+      "sog_src_djed_winddown_altcoinbuzz_20261130"
     ]
   },
   {

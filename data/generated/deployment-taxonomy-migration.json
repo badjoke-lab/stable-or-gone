@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-03T15:29:21.024Z",
+  "generated_at": "2026-12-09T00:19:15.690Z",
   "baseline_id": "sog_registry_v2_reserve_source_context_2026_06_25_batch_ao_batch_ap_batch_o_batch_p_batch_q_batch_r_batch_s_batch_t_batch_u_batch_v_batch_w_batch_x_batch_y_batch_z_batch_za_batch_zb_batch_zc_batch_zd_batch_ze_batch_zf_batch_zg_batch_zh_batch_zi_batch_zj_batch_zk_batch_zl_batch_zm_batch_zn_batch_zz_batch_zzz_batch_zzzz_batch_zzzza_batch_zzzzb_batch_zzzzc_batch_zzzzd_batch_zzzze",
   "verification_review": {
     "schema_version": "1.4",
@@ -2433,7 +2433,7 @@
       "freeze_capability": null,
       "blacklist_capability": null,
       "control_event_count": 0,
-      "evidence_count": 2,
+      "evidence_count": 4,
       "issues": []
     },
     {

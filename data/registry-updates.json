@@ -1,5 +1,17 @@
 [
   {
+    "id": "sog_update_2026_12_08_djed_winddown",
+    "date": "2026-12-08",
+    "title": "DJED wind-down recorded",
+    "category": "data",
+    "summary": "Recorded COTI's November 17 announcement that DJED and SHEN services wind down on December 31, 2026, updated the ADA redemption boundary, and marked the post-deadline allocation of remaining funds as an explicit known unknown.",
+    "related_paths": [
+      "/stablecoin/djed/",
+      "/event/sog_ev_djed_winddown_announced_20261117/",
+      "/updates/"
+    ]
+  },
+  {
     "id": "sog_update_2026_10_08_blast_usdb_winddown",
     "date": "2026-10-08",
     "title": "Blast USDB wind-down recorded",

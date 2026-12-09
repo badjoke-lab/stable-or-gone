@@ -154,5 +154,22 @@
     "recovery_date": null,
     "failure_mechanism": "product_launch",
     "notes": "The October 17 alpha-testnet announcement still described VAI minting as future beta functionality. Exact contract deployment and first mint remain unresolved."
+  },
+  {
+    "id": "sog_ev_djed_winddown_announced_20261117",
+    "stablecoin_id": "sog_st_djed",
+    "issuer_id": "sog_issuer_coti",
+    "event_type": "wind_down_announced",
+    "event_date": "2026-11-17",
+    "title": "COTI announces DJED and SHEN wind-down",
+    "description": "COTI Foundation announced that DJED and SHEN services will wind down on December 31, 2026 at 23:59 UTC. Holders were asked to redeem and convert DJED and SHEN back to ADA through the Djed protocol before then, subject to the reserve ratio, withdrawing positions from liquidity pools, lending markets or other DeFi platforms first. COTI stated that all systems remain operational, redemptions are open, the protocol remains maintained until December 31, and remaining funds will be allocated to outstanding DJED and SHEN holders once the wind-down is complete.",
+    "impact_level": "critical",
+    "confidence": "high",
+    "source_count": 3,
+    "event_status_effect": "discontinued",
+    "recovered": null,
+    "recovery_date": null,
+    "failure_mechanism": "voluntary_shutdown",
+    "notes": "Recorded as an orderly wind-down announcement, not a collapse or completed redemption failure. The December 31, 2026 service end and any post-deadline allocation remain future events to verify."
   }
 ]

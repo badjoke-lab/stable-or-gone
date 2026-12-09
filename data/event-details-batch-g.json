@@ -189,5 +189,33 @@
         "sog_issuer_venus_protocol"
       ]
     }
+  },
+  {
+    "id": "sog_ev_djed_winddown_announced_20261117",
+    "title": "COTI announces DJED and SHEN wind-down",
+    "subject_stablecoin_ids": [
+      "sog_st_djed"
+    ],
+    "subject_organization_ids": [
+      "sog_issuer_coti"
+    ],
+    "evidence_ids": [
+      "sog_src_djed_winddown_coti_20261117",
+      "sog_src_djed_winddown_altcoinbuzz_20261130",
+      "sog_src_djed_winddown_liqwid_20261201"
+    ],
+    "event_detail_kind": "termination",
+    "termination_detail": {
+      "summary": "COTI announced an orderly wind-down of DJED and SHEN services effective 2026-12-31 at 23:59 UTC. Protocol redemption into ADA remains open until then subject to the reserve ratio; the post-deadline allocation of remaining funds has been announced without a published method or date.",
+      "status": "winding_down",
+      "affected_deployment_ids": [
+        "sog_dep_djed_cardano_batch_g"
+      ],
+      "related_organization_ids": [
+        "sog_issuer_coti"
+      ],
+      "loss_or_exposure_text": null,
+      "resolution_date": null
+    }
   }
 ]

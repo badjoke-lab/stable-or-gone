@@ -11,12 +11,12 @@
     "relationships": 158,
     "classifications": 146,
     "profiles": 146,
-    "events": 234,
-    "event_details": 234,
-    "evidence": 669,
-    "evidence_relations": 669,
+    "events": 235,
+    "event_details": 235,
+    "evidence": 672,
+    "evidence_relations": 672,
     "reserve_reports": 131,
-    "known_unknowns": 385,
+    "known_unknowns": 386,
     "regulatory_notes": 10,
     "deployments": 218
   },
@@ -28,24 +28,24 @@
   },
   "expected_public_record_counts": {
     "primary_records": 146,
-    "events": 234,
-    "evidence": 669
+    "events": 235,
+    "evidence": 672
   },
   "expected_public_breakdown_counts": {
     "stablecoins": 146,
     "organizations": 126,
     "relationships": 158,
-    "evidence_relations": 669,
+    "evidence_relations": 672,
     "reserve_reports": 131,
-    "known_unknowns": 385,
+    "known_unknowns": 386,
     "regulatory_notes": 10,
     "deployments": 218
   },
   "expected_route_counts": {
     "stablecoin_detail": 146,
     "organization_detail": 126,
-    "event_detail": 234,
-    "total_detail": 506,
+    "event_detail": 235,
+    "total_detail": 507,
     "declared_main_routes": 13
   },
   "machine_readable_contract": {
@@ -87,5 +87,5 @@
   "source_commit": "agent01/sog-deusd-batch-ap",
   "captured_at": "2026-12-04",
   "expected_market_access_records": 17,
-  "expected_detail_routes": 506
+  "expected_detail_routes": 507
 }
