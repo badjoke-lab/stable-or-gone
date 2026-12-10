@@ -10,10 +10,10 @@
       "relationships": 158,
       "classifications": 146,
       "profiles": 146,
-      "events": 235,
-      "event_details": 235,
-      "evidence": 672,
-      "evidence_relations": 672,
+      "events": 237,
+      "event_details": 237,
+      "evidence": 674,
+      "evidence_relations": 674,
       "reserve_reports": 131,
       "known_unknowns": 386,
       "regulatory_notes": 10,
@@ -28,15 +28,15 @@
     },
     "public": {
       "primary_records": 146,
-      "events": 235,
-      "evidence": 672
+      "events": 237,
+      "evidence": 674
     }
   },
   "route_counts": {
     "stablecoin_detail": 146,
     "organization_detail": 126,
-    "event_detail": 235,
-    "total_detail": 507,
+    "event_detail": 237,
+    "total_detail": 509,
     "declared_main_routes": 13
   },
   "provenance_template_mode": "sentinel_until_build",

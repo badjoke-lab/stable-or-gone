@@ -7,9 +7,9 @@
     "legacy_issuer_type":"company",
     "jurisdiction":"Malta / European Economic Area",
     "official_url":"https://stablr.com/",
-    "summary":"Malta-based regulated electronic-money institution and issuer of StablR Euro (EURR) and StablR USD (USDR).",
+    "summary":"Malta-based regulated electronic-money institution and issuer of StablR Euro (EURR) and StablR USD (USDR). Shareholders resolved on 2026-11-03 to seek dissolution and winding-up through the Maltese Civil Court (Commercial Section) after the May 2026 incident suspension; a court application was filed on 2026-11-06.",
     "confidence":"high",
-    "last_verified_at":"2026-07-09",
-    "notes":"Current official product pages state that StablR Ltd. is licensed and regulated in Malta and authorized to issue electronic money tokens under MiCA."
+    "last_verified_at":"2026-12-10",
+    "notes":"StablR Ltd. is licensed and regulated in Malta and authorized to issue electronic money tokens under MiCA. Its 2026-11-06 notification states the dissolution resolution followed MFSA approval to proceed in that manner, that reserve assets backing lawfully issued EURR and USDR remain in segregated accounts, and that further updates will come from the court-appointed liquidator."
   }
 ]

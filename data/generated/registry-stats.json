@@ -8,9 +8,9 @@
     "relationships": 158,
     "classifications": 146,
     "profiles": 146,
-    "events": 235,
-    "event_details": 235,
-    "evidence": 672,
+    "events": 237,
+    "event_details": 237,
+    "evidence": 674,
     "reserve_reports": 131,
     "known_unknowns": 386,
     "regulatory_notes": 10,
@@ -27,22 +27,22 @@
       "inactive": 2,
       "migrated": 2,
       "rebranded": 1,
-      "restricted": 14,
+      "restricted": 12,
       "terminated": 5,
       "unknown": 3,
-      "winding_down": 5
+      "winding_down": 7
     },
     "active_side": {
-      "count": 122,
-      "share": 0.8356,
+      "count": 120,
+      "share": 0.8219,
       "statuses": [
         "active",
         "restricted"
       ]
     },
     "historical_side": {
-      "count": 24,
-      "share": 0.1644,
+      "count": 26,
+      "share": 0.1781,
       "statuses": [
         "collapsed",
         "inactive",
@@ -64,13 +64,12 @@
   "composition": {
     "legacy_status_compatibility": {
       "active": 108,
-      "discontinued": 12,
+      "discontinued": 14,
       "failed": 6,
       "impaired": 2,
       "limited": 10,
       "migrated": 2,
       "rebranded": 1,
-      "restricted": 2,
       "unknown": 3
     },
     "issuance_statuses": {
@@ -296,7 +295,7 @@
       "reserve": 2,
       "security": 10,
       "testing": 1,
-      "wind_down": 15
+      "wind_down": 17
     },
     "canonical_event_subtypes": {
       "acquired": 1,
@@ -358,7 +357,7 @@
       "token_migration": 2,
       "wind_down": 2,
       "wind_down_and_final_redemption": 3,
-      "wind_down_announced": 5
+      "wind_down_announced": 7
     },
     "event_detail_kinds": {
       "depeg": 7,
@@ -372,7 +371,7 @@
       "regulatory": 6,
       "reserve_change": 7,
       "security_incident": 8,
-      "termination": 10
+      "termination": 12
     },
     "event_status_effect_categories": {
       "active": 127,
@@ -385,16 +384,16 @@
       "restricted": 31,
       "terminated": 2,
       "unknown": 5,
-      "winding_down": 8
+      "winding_down": 10
     },
     "event_recovery_categories": {
       "collapsed": 3,
-      "not_applicable": 219,
+      "not_applicable": 221,
       "not_recovered": 9,
       "recovered": 4
     },
     "event_impact_levels": {
-      "critical": 32,
+      "critical": 34,
       "high": 88,
       "low": 2,
       "medium": 113
@@ -406,7 +405,7 @@
       "independent_news_or_analysis": 28,
       "legal_or_terms": 22,
       "official_documentation_or_product": 274,
-      "official_statement_or_announcement": 217,
+      "official_statement_or_announcement": 219,
       "onchain_record_or_explorer": 22,
       "other_or_unknown": 2,
       "regulatory_or_court": 8,
@@ -463,7 +462,7 @@
       "official_protocol_guide": 4,
       "official_protocol_milestone": 2,
       "official_protocol_roadmap": 1,
-      "official_protocol_update": 4,
+      "official_protocol_update": 6,
       "official_report": 2,
       "official_repository": 12,
       "official_social": 3,
@@ -508,29 +507,29 @@
       "governance_primary": 21,
       "government_or_legal": 8,
       "independent_third_party": 38,
-      "subject_controlled": 541,
+      "subject_controlled": 543,
       "technical_primary": 38,
       "unknown": 2
     },
     "evidence_primary_states": {
-      "primary": 628,
+      "primary": 630,
       "secondary": 44
     },
     "evidence_reliabilities": {
-      "high": 568,
+      "high": 570,
       "medium": 104
     },
     "canonical_evidence_reliabilities_raw": {
-      "high": 568,
+      "high": 570,
       "medium": 104
     },
     "evidence_archive_states": {
-      "archive_index": 482,
+      "archive_index": 484,
       "direct_snapshot": 65,
       "not_recorded": 125
     },
     "evidence_relation_kinds": {
-      "explicit_v2": 572,
+      "explicit_v2": 574,
       "legacy_subject_projection": 100
     },
     "evidence_claim_scopes_non_exclusive": {
@@ -727,6 +726,7 @@
       "containment": 1,
       "contemporaneous_mainnet_availability_record": 1,
       "continued_recovery_work_and_continued_mint_redeem_suspension": 1,
+      "continued_suspension_and_recovery_plan_before_dissolution": 1,
       "continuous_asset_identity": 1,
       "contract": 1,
       "contract_address": 19,
@@ -749,6 +749,7 @@
       "counterparties": 1,
       "counterparty_route": 1,
       "coupon_mechanism": 1,
+      "court_application": 1,
       "credit_mechanics": 1,
       "credit_supply_demand_and_stabilization_mechanics": 1,
       "crvusd_protocol_lifecycle_context": 1,
@@ -847,6 +848,8 @@
       "direct_mint_redeem_access_native_and_bridged_networks_and_exact_identifiers": 1,
       "discontinued_date": 2,
       "discontinued_status": 1,
+      "dissolution_resolution": 1,
+      "dissolution_resolution_court_application_and_holder_claims_in_winding_up": 1,
       "distribution": 13,
       "distribution_agreement": 1,
       "distribution_and_deployment": 1,
@@ -1046,6 +1049,7 @@
       "hkdap_reserve_trust_segregation_and_structure": 1,
       "holder redemption right, Circle Mint eligibility, reserve ownership for users, reserve segregation, and one-to-one redemption": 1,
       "holder_action": 2,
+      "holder_claims_process": 1,
       "holdstation_pay_vietnam_stablecoin_fiat_access": 1,
       "HoneyFactory": 1,
       "identity": 110,
@@ -1290,6 +1294,7 @@
       "mint_burn_mechanics": 1,
       "mint_controller": 1,
       "mint_redeem_condition": 1,
+      "mint_redeem_suspension": 2,
       "mint_redemption": 1,
       "mint_redemption_and_related_asset": 1,
       "mint_transfer_redeem": 1,
@@ -1564,6 +1569,7 @@
       "recovery": 3,
       "recovery_plan": 2,
       "recovery_plan_activation_regulator_dialogue_and_continued_mint_redeem_suspension": 1,
+      "recovery_plan_active": 1,
       "recovery_status": 1,
       "redeem": 1,
       "redemption": 92,
@@ -1595,6 +1601,7 @@
       "regional_restriction": 1,
       "registration_number": 1,
       "regulated_partner_redemption": 1,
+      "regulator_engagement": 1,
       "regulatory": 3,
       "regulatory_authorization": 1,
       "regulatory_context": 17,
@@ -1716,6 +1723,7 @@
       "seeding_phase_and_full_live_condition": 1,
       "seeding_start": 1,
       "segregated_accounts": 1,
+      "segregated_reserve_assets": 2,
       "segregation": 3,
       "seigniorage_model": 1,
       "sekau_identity_reserves_redemption_access_and_contracts": 1,
@@ -2338,7 +2346,7 @@
     },
     "evidence_archive_not_recorded": {
       "count": 125,
-      "share": 0.186
+      "share": 0.1855
     },
     "evidence_polluted_reliability_compatibility": {
       "count": 0,
@@ -2346,7 +2354,7 @@
     },
     "evidence_duplicate_urls_preserved": {
       "count": 37,
-      "share": 0.0551
+      "share": 0.0549
     },
     "income_profiles_all_unknown": {
       "count": 3,
