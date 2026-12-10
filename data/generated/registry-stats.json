@@ -8,9 +8,9 @@
     "relationships": 158,
     "classifications": 146,
     "profiles": 146,
-    "events": 237,
-    "event_details": 237,
-    "evidence": 674,
+    "events": 238,
+    "event_details": 238,
+    "evidence": 676,
     "reserve_reports": 131,
     "known_unknowns": 386,
     "regulatory_notes": 10,
@@ -290,7 +290,7 @@
       "other": 8,
       "ownership": 1,
       "recovery": 2,
-      "redemption": 4,
+      "redemption": 5,
       "regulatory": 5,
       "reserve": 2,
       "security": 10,
@@ -341,7 +341,7 @@
       "rebrand_and_classification_change": 1,
       "rebrand_or_lifecycle_transition": 1,
       "recovery": 1,
-      "redemption_change": 4,
+      "redemption_change": 5,
       "regulatory": 1,
       "regulatory_action": 3,
       "regulatory_settlement": 1,
@@ -371,7 +371,7 @@
       "regulatory": 6,
       "reserve_change": 7,
       "security_incident": 8,
-      "termination": 12
+      "termination": 13
     },
     "event_status_effect_categories": {
       "active": 127,
@@ -384,16 +384,16 @@
       "restricted": 31,
       "terminated": 2,
       "unknown": 5,
-      "winding_down": 10
+      "winding_down": 11
     },
     "event_recovery_categories": {
       "collapsed": 3,
-      "not_applicable": 221,
+      "not_applicable": 222,
       "not_recovered": 9,
       "recovered": 4
     },
     "event_impact_levels": {
-      "critical": 34,
+      "critical": 35,
       "high": 88,
       "low": 2,
       "medium": 113
@@ -405,7 +405,7 @@
       "independent_news_or_analysis": 28,
       "legal_or_terms": 22,
       "official_documentation_or_product": 274,
-      "official_statement_or_announcement": 219,
+      "official_statement_or_announcement": 221,
       "onchain_record_or_explorer": 22,
       "other_or_unknown": 2,
       "regulatory_or_court": 8,
@@ -467,7 +467,7 @@
       "official_repository": 12,
       "official_social": 3,
       "official_social_statement": 1,
-      "official_statement": 42,
+      "official_statement": 44,
       "official_terms": 2,
       "official_website": 31,
       "official_whitepaper": 7,
@@ -507,29 +507,29 @@
       "governance_primary": 21,
       "government_or_legal": 8,
       "independent_third_party": 38,
-      "subject_controlled": 543,
+      "subject_controlled": 545,
       "technical_primary": 38,
       "unknown": 2
     },
     "evidence_primary_states": {
-      "primary": 630,
+      "primary": 632,
       "secondary": 44
     },
     "evidence_reliabilities": {
-      "high": 570,
+      "high": 572,
       "medium": 104
     },
     "canonical_evidence_reliabilities_raw": {
-      "high": 570,
+      "high": 572,
       "medium": 104
     },
     "evidence_archive_states": {
-      "archive_index": 484,
+      "archive_index": 486,
       "direct_snapshot": 65,
       "not_recorded": 125
     },
     "evidence_relation_kinds": {
-      "explicit_v2": 574,
+      "explicit_v2": 576,
       "legacy_subject_projection": 100
     },
     "evidence_claim_scopes_non_exclusive": {
@@ -846,6 +846,7 @@
       "deusd_fully_collateralized_yield_bearing_synthetic_dollar_design": 1,
       "deusd_sunset_no_value_statement_and_live_one_to_one_usdc_claims_for_holders": 1,
       "direct_mint_redeem_access_native_and_bridged_networks_and_exact_identifiers": 1,
+      "direct_redemption_ended": 1,
       "discontinued_date": 2,
       "discontinued_status": 1,
       "dissolution_resolution": 1,
@@ -977,6 +978,7 @@
       "fiat_on_ramp": 1,
       "fidd_identity_issuer_launch_one_dollar_purchase_redemption": 1,
       "final_redemption_context": 1,
+      "final_redemption_reminder_and_deadline_terms": 1,
       "firm_borrowing": 1,
       "firm_is_later_protocol": 1,
       "first_emission": 1,
@@ -1089,6 +1091,7 @@
       "initial_configuration": 1,
       "initial_distribution": 1,
       "initial_networks": 1,
+      "initial_redemption_closure_and_mandatory_redemption": 1,
       "initial_redemption_period": 1,
       "institutional_access": 1,
       "institutional_use": 1,
@@ -1255,6 +1258,7 @@
       "mainnet_launch_date_solana_identity_initial_design": 1,
       "mainusd_identity_launch_brale_issuer_eligible_us_businesses": 1,
       "maker_fork": 1,
+      "mandatory_redemption_usdc": 2,
       "market_access": 7,
       "market_price": 4,
       "market_support": 1,
@@ -1407,6 +1411,7 @@
       "ownership_and_operator_transition": 1,
       "paired_mint_redemption": 1,
       "par_redemption_right": 1,
+      "par_redemption_terms": 1,
       "partner_access": 1,
       "partner_eligibility": 2,
       "partnership": 2,
@@ -1447,6 +1452,8 @@
       "planned_multichain_use": 1,
       "planned_payment_settlement": 1,
       "platform service conditions": 1,
+      "platform_access_end": 1,
+      "platform_access_ended": 1,
       "platform_redemption_termination": 1,
       "platform_service_and_reflection_conditions": 1,
       "plnq_gbpq_ethereum_contract_identity_availability_and_par_redemption": 1,
@@ -1586,9 +1593,10 @@
       "redemption_closure": 1,
       "redemption_conditions": 1,
       "redemption_contract": 1,
-      "redemption_deadline": 1,
+      "redemption_deadline": 2,
       "redemption_exit": 2,
       "redemption_minimum": 1,
+      "redemption_period_closure": 1,
       "redemption_processor": 1,
       "redemption_rights_and_fees": 1,
       "redemption_route": 2,
@@ -1965,6 +1973,7 @@
       "v2_rebase_model": 1,
       "v5_upgrade": 1,
       "vai_minting_future_beta": 1,
+      "valuation_rate_basis": 1,
       "value_target": 1,
       "variable_rewards": 1,
       "vault": 1,
@@ -2346,7 +2355,7 @@
     },
     "evidence_archive_not_recorded": {
       "count": 125,
-      "share": 0.1855
+      "share": 0.1849
     },
     "evidence_polluted_reliability_compatibility": {
       "count": 0,
@@ -2354,7 +2363,7 @@
     },
     "evidence_duplicate_urls_preserved": {
       "count": 37,
-      "share": 0.0549
+      "share": 0.0547
     },
     "income_profiles_all_unknown": {
       "count": 3,
