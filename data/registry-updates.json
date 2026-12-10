@@ -1,5 +1,17 @@
 [
   {
+    "id": "sog_update_2026_12_11_gyen_redemption_closure",
+    "date": "2026-12-11",
+    "title": "GYEN direct redemption closure recorded",
+    "category": "data",
+    "summary": "Recorded GMO Trust's confirmation that the GYEN Initial Redemption Period closed on November 11, 2026, direct redemption and platform access ended, and remaining GYEN is subject to mandatory redemption in USDC expected by the end of 2026.",
+    "related_paths": [
+      "/stablecoin/gyen/",
+      "/event/sog_ev_gyen_initial_redemption_closed_20261111/",
+      "/updates/"
+    ]
+  },
+  {
     "id": "sog_update_2026_12_10_stablr_dissolution",
     "date": "2026-12-10",
     "title": "StablR EURR and USDR winding-up recorded",
