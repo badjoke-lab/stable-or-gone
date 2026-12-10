@@ -1,5 +1,18 @@
 [
   {
+    "id": "sog_update_2026_12_10_stablr_dissolution",
+    "date": "2026-12-10",
+    "title": "StablR EURR and USDR winding-up recorded",
+    "category": "data",
+    "summary": "Recorded StablR's November 6 announcement that shareholders resolved to seek dissolution and court-supervised winding-up, with EURR and USDR minting and redemption still suspended and holder claims to be addressed in the winding-up.",
+    "related_paths": [
+      "/stablecoin/stablr-eurr/",
+      "/stablecoin/stablr-usdr/",
+      "/event/sog_ev_eurr_dissolution_20261106/",
+      "/updates/"
+    ]
+  },
+  {
     "id": "sog_update_2026_12_08_djed_winddown",
     "date": "2026-12-08",
     "title": "DJED wind-down recorded",
