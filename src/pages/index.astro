@@ -86,14 +86,41 @@ const latestGuides = featuredGuides.filter((guide) => guide.slug !== leadGuide?.
 
 const title = 'Stable or Gone — Stablecoin Historical Registry';
 const description = 'A source-backed historical registry of stablecoins, connected organizations, material events, access conditions, and evidence.';
-const jsonLd = {
-  '@context': 'https://schema.org',
-  '@type': 'WebSite',
-  name: 'Stable or Gone',
-  url: 'https://www.stableorgone.com/',
-  description,
-  inLanguage: 'en'
-};
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: 'Stable or Gone',
+    url: 'https://www.stableorgone.com/',
+    description,
+    inLanguage: 'en'
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    '@id': 'https://www.stableorgone.com/#dataset',
+    name: 'Stable or Gone — Stablecoin Historical Registry',
+    description,
+    url: 'https://www.stableorgone.com/',
+    dateModified: latestVerified === '—' ? undefined : latestVerified,
+    isAccessibleForFree: true,
+    inLanguage: 'en',
+    creator: { '@type': 'Organization', name: 'BadJoke-Lab', url: 'https://badjoke-lab.com/' },
+    measurementTechnique: 'Reviewed stablecoin, organization, relationship, lifecycle event, and evidence records with cited sources',
+    variableMeasured: [
+      `Stablecoins: ${stablecoins.length}`,
+      `Organizations: ${organizations.length}`,
+      `Relationships: ${relationships.length}`,
+      `Material events: ${events.length}`,
+      `Evidence records: ${evidence.length}`
+    ],
+    distribution: [
+      { '@type': 'DataDownload', name: 'Data manifest', encodingFormat: 'application/json', contentUrl: 'https://www.stableorgone.com/data/manifest.json' },
+      { '@type': 'DataDownload', name: 'Registry statistics', encodingFormat: 'application/json', contentUrl: 'https://www.stableorgone.com/data/stats.json' },
+      { '@type': 'DataDownload', name: 'Version and record counts', encodingFormat: 'application/json', contentUrl: 'https://www.stableorgone.com/version.json' }
+    ]
+  }
+];
 ---
 <BaseLayout title={title} description={description} canonicalPath="/" jsonLd={jsonLd}>
   <div class="home-ledger home-observatory" data-home-priority="state-first">
