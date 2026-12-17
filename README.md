@@ -6,7 +6,50 @@ Public site: https://www.stableorgone.com/
 
 SOG is not a live price dashboard, trading terminal, safety ranking, market-cap ranking, yield leaderboard, or source of investment advice.
 
-## Current reviewed checkpoint
+## Explore the registry
+
+- [Stablecoins](https://www.stableorgone.com/stablecoins/) — every canonical stable asset, with its lifecycle status, backing model, and evidence
+- [Issuers and organizations](https://www.stableorgone.com/issuers/)
+- [Events](https://www.stableorgone.com/events/) — launches, depegs, wind-downs, failures, and regulatory actions
+- [Stats](https://www.stableorgone.com/stats/) — what the registry looks like now, with the recorded scope stated for every figure
+- [Compare](https://www.stableorgone.com/compare/) — stable assets side by side on recorded canonical dimensions
+- [Access & Regulation Explorer](https://www.stableorgone.com/access-regulation/)
+- [Guides](https://www.stableorgone.com/guides/) — stablecoin regulation and access, country by country
+- [Methodology](https://www.stableorgone.com/methodology/) — inclusion rules, evidence standards, and known limits
+- [Public data](https://www.stableorgone.com/data/manifest.json) — machine-readable projections of the reviewed canonical data; [stats JSON](https://www.stableorgone.com/data/stats.json) carries the current counts
+
+## Crypto Registry Network
+
+Stable or Gone is one of the Crypto Registry Network (CRN) registries, which record the documented history of crypto services with sourced evidence and no rankings.
+
+- [Wallet Lifecycle Registry](https://wlr.badjoke-lab.com/) — wallet makers and products, lifecycle, incidents, and support status
+- [Historical Exchange Index](https://hei.badjoke-lab.com/) — exchanges, launches, restrictions, and closures
+- [Bridge Incident Registry](https://bir.badjoke-lab.com/) — bridge incidents, recovery, and compensation
+- [Crypto Yield Archive](https://cya.badjoke-lab.com/) — yield platforms, product terms, wind-downs, and repayment outcomes
+- [Crypto Card Lifecycle Registry](https://cclr.badjoke-lab.com/) — crypto payment card programs and their lifecycle events
+
+New records and notable updates are posted on Bluesky: [@cryptoregnet.bsky.social](https://bsky.app/profile/cryptoregnet.bsky.social).
+
+## Current registry
+
+Counts at the current reviewed canonical checkpoint, `sog_batch_ap_deusd_canonical_146_2026_12_04` (recorded 2026-12-04, PR #699, in `docs/migration/current-canonical-checkpoint.json`), recounted from the canonical data groups on `main` when this section was last updated. The live figures are always in [stats JSON](https://www.stableorgone.com/data/stats.json); this block is a dated snapshot, not a perpetually current claim.
+
+```text
+Canonical stable assets: 146
+Organizations: 126
+Relationships: 158
+Events: 238
+Evidence: 676
+Evidence Relations: 676
+Deployments: 218
+Market Access Records: 17
+Reserve Reports: 131
+Known Unknowns: 386
+```
+
+## Historical checkpoint (119 assets, preserved as recorded)
+
+The block below is the earlier reviewed checkpoint that this README previously presented as current. It is kept verbatim as history: historical checkpoints and statistics history are immutable in this repository, and the artifacts that record them are not rewritten when the registry grows. It does not describe the registry today.
 
 ```text
 Canonical stable assets: 119
@@ -37,22 +80,13 @@ legacy-host 301: complete and strict-gated
 
 A fixed work-item commit is an immutable entry checkpoint, not a perpetually current production claim. Current `main` and production equality is verified dynamically by `.github/workflows/deploy-production.yml`, the domain-migration gate, provenance/output-parity checks, relevant production visual review, and Issue #479.
 
-## Current workstream
+## Current operations
 
-```text
-PR #523: merged and production-verified canonical Market Access implementation
-PR #534: merged and production-verified closeout
-PR #535: bounded Japan Market Access Expansion Review Batch 1 authority
-PR #536: Market Access review no-go closeout
-Current implementation authority: REVIEW GATE
-Current active review authority: Evidence Archive Payload Verification Batch 2
-Review mode: review-only
-Later canonical implementation lane authorized: no
-```
+Routine operations run under the standing operations authority adopted on 2026-12-03 in PR #698: `config/standing-operations-authority.json` (`sog_standing_operations_authority_2026_12_03`). It allows conditional autonomous merge for work inside its authorized scope — canonical data additions that follow the established review procedure, evidence and archive supplementation, corrections, bug fixes, broken-link repair, documentation that does not change a specification or boundary, validator improvements that weaken nothing, and guides and SEO work under existing policies — once every recorded merge condition is verified. Specifications, schema, identity and classification standards, data deletion, large design or feature changes, new costs or contracts, and permission or security changes still need an owner decision.
 
-The active Batch 2 lane deterministically selects ten current unarchived canonical Evidence identities using the historical Queue v7 non-ranking priority semantics after excluding the ten Evidence identities already reviewed in Payload Verification Batch 1. It then permits manual exact-source and dated-Wayback payload review only.
+The authority changes authorization mechanics only. Evidence, classification, data-quality, canonical-consistency, and validation standards are unchanged, bounded lane authorities still set the standards for their lanes, and where conditions conflict the stricter one applies. `AGENTS.md` is the mandatory entry point and carries the current authority summary.
 
-Canonical `archived_url` changes remain prohibited in this review authority. Any exact dated archive URLs judged promotable require a separate reviewed and merged implementation authority.
+Before that, the registry moved one bounded workstream at a time. The last such state this README recorded was PR #523 to #536 (JPYSC Market Access implementation, its closeout, and a Market Access expansion review that closed as no-go), with the implementation authority resting at REVIEW GATE and Evidence Archive Payload Verification Batch 2 as the active review-only lane. Those records remain in the repository as history; the sections below that describe them are labelled accordingly, and they no longer gate routine work.
 
 ## Current public surfaces
 
@@ -89,21 +123,21 @@ Read the merged current versions in this order before non-trivial work:
 
 ```text
 AGENTS.md
+config/standing-operations-authority.json
 docs/spec-governance.md
 docs/roadmap.md
 docs/deployment-policy.md
-docs/roadmap-amendments/2026-08-09-evidence-archive-payload-verification-batch-2-review-authority.md
-docs/quality/evidence-archive-payload-verification-batch-2-review-authority-spec.md
-config/evidence-archive-payload-verification-batch-2-review-authority.json
-config/evidence-archive-payload-verification-batch-1.json
-docs/migration/evidence-archive-maintenance-queue-v7-pr403.json
-config/evidence-archive-maintenance-queue-v7-pr403.json
+docs/post-351-data-growth-operating-spec.md
+docs/stats-spec.md
+the bounded authority and specification that govern the lane being worked on
 current named source reviews, baselines, queues, audits, and validators
 ```
 
 Merged repository authority outranks chat memory, handoff prose, issue discussion, stale branch state, generated reports, and unmerged drafts. Historical PR-specific checkpoint artifacts remain historical evidence.
 
-## Evidence Archive Payload Verification Batch 2 boundary
+## Evidence Archive Payload Verification Batch 2 boundary (historical)
+
+This was the active review lane at the 119-asset checkpoint, and its counts belong to that checkpoint. It is preserved as the record of that lane; archive supplementation now runs under the standing operations authority, with this lane's evidence standards still in force where they apply.
 
 ```text
 archive recorded: 463
@@ -117,7 +151,7 @@ canonical archive additions authorized by this review: 0
 
 Redirect-only results, CDX metadata alone, replacement targets, or payloads whose claim scope cannot be independently verified are insufficient. `reviewed_no_safe_change` is a valid outcome. Automatic archive promotion is prohibited.
 
-## Completed JPYSC Market Access work
+## Completed JPYSC Market Access work (historical)
 
 PR #523's bounded transition is complete and production-verified:
 
@@ -131,7 +165,7 @@ Detail routes: 422 -> 422
 
 The JPYSC records remain provider-scoped to SBI VC Trade / VCTRADE in Japan and are not generalized into country-wide availability or future transfer capability.
 
-## Completed Market Access expansion review
+## Completed Market Access expansion review (historical)
 
 ```text
 RLUSD × SBI VC Trade / BITPOINT — no-go
