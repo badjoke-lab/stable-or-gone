@@ -8,9 +8,9 @@
     "relationships": 158,
     "classifications": 146,
     "profiles": 146,
-    "events": 238,
-    "event_details": 238,
-    "evidence": 677,
+    "events": 239,
+    "event_details": 239,
+    "evidence": 678,
     "reserve_reports": 131,
     "known_unknowns": 386,
     "regulatory_notes": 10,
@@ -290,7 +290,7 @@
       "other": 8,
       "ownership": 1,
       "recovery": 2,
-      "redemption": 5,
+      "redemption": 6,
       "regulatory": 5,
       "reserve": 2,
       "security": 10,
@@ -341,7 +341,7 @@
       "rebrand_and_classification_change": 1,
       "rebrand_or_lifecycle_transition": 1,
       "recovery": 1,
-      "redemption_change": 5,
+      "redemption_change": 6,
       "regulatory": 1,
       "regulatory_action": 3,
       "regulatory_settlement": 1,
@@ -367,7 +367,7 @@
       "launch": 102,
       "migration": 31,
       "other": 41,
-      "redemption_change": 6,
+      "redemption_change": 7,
       "regulatory": 6,
       "reserve_change": 7,
       "security_incident": 8,
@@ -379,7 +379,7 @@
       "historical_context": 2,
       "inactive": 1,
       "migrated": 2,
-      "no_lifecycle_change": 46,
+      "no_lifecycle_change": 47,
       "rebranded": 1,
       "restricted": 31,
       "terminated": 2,
@@ -388,13 +388,13 @@
     },
     "event_recovery_categories": {
       "collapsed": 3,
-      "not_applicable": 222,
+      "not_applicable": 223,
       "not_recovered": 9,
       "recovered": 4
     },
     "event_impact_levels": {
       "critical": 35,
-      "high": 88,
+      "high": 89,
       "low": 2,
       "medium": 113
     },
@@ -405,7 +405,7 @@
       "independent_news_or_analysis": 28,
       "legal_or_terms": 22,
       "official_documentation_or_product": 274,
-      "official_statement_or_announcement": 222,
+      "official_statement_or_announcement": 223,
       "onchain_record_or_explorer": 22,
       "other_or_unknown": 2,
       "regulatory_or_court": 8,
@@ -467,7 +467,7 @@
       "official_repository": 12,
       "official_social": 3,
       "official_social_statement": 1,
-      "official_statement": 44,
+      "official_statement": 45,
       "official_terms": 2,
       "official_website": 31,
       "official_whitepaper": 7,
@@ -507,29 +507,29 @@
       "governance_primary": 21,
       "government_or_legal": 8,
       "independent_third_party": 38,
-      "subject_controlled": 546,
+      "subject_controlled": 547,
       "technical_primary": 38,
       "unknown": 2
     },
     "evidence_primary_states": {
-      "primary": 633,
+      "primary": 634,
       "secondary": 44
     },
     "evidence_reliabilities": {
-      "high": 573,
+      "high": 574,
       "medium": 104
     },
     "canonical_evidence_reliabilities_raw": {
-      "high": 573,
+      "high": 574,
       "medium": 104
     },
     "evidence_archive_states": {
-      "archive_index": 487,
+      "archive_index": 488,
       "direct_snapshot": 65,
       "not_recorded": 125
     },
     "evidence_relation_kinds": {
-      "explicit_v2": 577,
+      "explicit_v2": 578,
       "legacy_subject_projection": 100
     },
     "evidence_claim_scopes_non_exclusive": {
@@ -685,6 +685,7 @@
       "ceur_to_eurm_rebrand_no_contract_or_peg_change": 1,
       "chain_expansion": 1,
       "chain_specific_design": 1,
+      "chain_support_discontinuation_tezos_kava": 1,
       "chf_reference": 1,
       "chfau_identity_reserves_redemption_access_and_contracts": 1,
       "chfau_launch_identity_issuer_reserve_and_regulatory_context": 1,
@@ -943,7 +944,7 @@
       "eusd_release_date": 1,
       "eUSX_boundary": 1,
       "event": 29,
-      "event_date": 6,
+      "event_date": 7,
       "exchange": 1,
       "exchange_adoption": 1,
       "exchange_adoption_context": 1,
@@ -1104,6 +1105,7 @@
       "issuance_access": 1,
       "issuance_and_collateral": 1,
       "issuance_and_redemption": 1,
+      "issuance_cessation": 1,
       "issuance_mechanics": 1,
       "issuance_start": 2,
       "issuance_status": 1,
@@ -1594,7 +1596,7 @@
       "redemption_closure": 1,
       "redemption_conditions": 1,
       "redemption_contract": 1,
-      "redemption_deadline": 2,
+      "redemption_deadline": 3,
       "redemption_exit": 2,
       "redemption_minimum": 1,
       "redemption_period_closure": 1,
@@ -2348,7 +2350,7 @@
     },
     "evidence_provenance_unknown": {
       "count": 2,
-      "share": 0.003
+      "share": 0.0029
     },
     "evidence_primary_state_unknown": {
       "count": 0,
@@ -2356,7 +2358,7 @@
     },
     "evidence_archive_not_recorded": {
       "count": 125,
-      "share": 0.1846
+      "share": 0.1844
     },
     "evidence_polluted_reliability_compatibility": {
       "count": 0,
@@ -2364,7 +2366,7 @@
     },
     "evidence_duplicate_urls_preserved": {
       "count": 37,
-      "share": 0.0547
+      "share": 0.0546
     },
     "income_profiles_all_unknown": {
       "count": 3,

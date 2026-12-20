@@ -24,9 +24,9 @@
     "stablecoin_id": "sog_st_usdt",
     "issuer_id": "sog_issuer_tether",
     "topic": "chain_deployment_status",
-    "description": "USDT exists across many networks; native, issuer-supported, bridged, frozen, deprecated, unsupported, or legacy status needs source-backed chain-by-chain review.",
+    "description": "USDT exists across many networks; native, issuer-supported, bridged, frozen, deprecated, unsupported, or legacy status needs source-backed chain-by-chain review. Tezos and Kava are now documented at event level (issuance ceased 2026-12-18, redemptions announced as available until 2027-12-18), but SOG still carries no deployment rows or contract identifiers for either chain, and Tether has not stated what happens to tokens remaining there after the redemption deadline.",
     "severity": "medium",
-    "last_checked_at": "2026-06-04",
+    "last_checked_at": "2026-12-21",
     "notes": "PR-024D keeps USDT multichain deployment coverage as a dedicated source-review area rather than treating all USDT-like assets as issuer-supported USDT."
   },
   {

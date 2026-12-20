@@ -82,5 +82,22 @@
     "confidence": "high",
     "source_count": 2,
     "notes": "Provider- and customer-scope matter: the reviewed launch is for eligible overseas Binance Pay users visiting Japan and is not available to residents of Japan. The PayPay merchant receives JPY; this record does not claim that PayPay merchants directly custody or settle in USDT or USDC, nor that either asset has universal Japan-wide access."
+  },
+  {
+    "id": "sog_ev_usdt_tezos_kava_issuance_ceased_20261218",
+    "stablecoin_id": "sog_st_usdt",
+    "issuer_id": "sog_issuer_tether",
+    "event_type": "redemption_change",
+    "event_date": "2026-12-18",
+    "title": "Tether ceases new USDT issuance on Tezos and Kava; redemption window runs to December 2027",
+    "description": "Tether announced that it would discontinue support for USDt on the Tezos and Kava blockchains after a strategic review of the blockchain transport layers for Tether tokens. All new issuance of USDt on Tezos and Kava ceased with immediate effect on 18 December 2026. Redemptions remain available for 12 months, until 18 December 2027, in accordance with Tether's Terms of Service; eligible customers holding USDt on either blockchain are encouraged to redeem before that deadline or to swap into USDt on other chains through third-party platforms that support such swaps. The announcement identifies Tether International, S.A. de C.V. as the issuer of USDt.",
+    "impact_level": "high",
+    "event_status_effect": "none",
+    "recovered": null,
+    "recovery_date": null,
+    "failure_mechanism": "issuer_chain_support_discontinuation",
+    "confidence": "high",
+    "source_count": 1,
+    "notes": "Chain-level issuance and redemption change, not an asset-wide lifecycle change: USDT remains active and Tether says USDt on other chains will continue to be supported. The 18 December 2027 redemption deadline is an announced future date, not a completed event, and the announcement does not state what happens to tokens remaining on Tezos or Kava after it. SOG does not yet carry Tezos or Kava deployment rows for USDT, so this event does not add deployment records or contract identifiers; that chain-by-chain map remains a known unknown."
   }
 ]

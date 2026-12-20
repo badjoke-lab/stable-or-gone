@@ -1125,5 +1125,35 @@
       "incident_response"
     ],
     "is_primary": false
+  },
+  {
+    "id": "sog_src_tether_tezos_kava_discontinuation_20261218",
+    "stablecoin_id": "sog_st_usdt",
+    "issuer_id": "sog_issuer_tether",
+    "event_id": "sog_ev_usdt_tezos_kava_issuance_ceased_20261218",
+    "source_type": "official_statement",
+    "title": "Tether Announces Strategic Transition to Discontinue USDt Support on Tezos and Kava",
+    "url": "https://tether.io/news/tether-announces-strategic-transition-to-discontinue-usdt-support-on-tezos-and-kava/",
+    "publisher": "Tether",
+    "published_at": null,
+    "archived_url": "https://web.archive.org/web/*/https://tether.io/news/tether-announces-strategic-transition-to-discontinue-usdt-support-on-tezos-and-kava/",
+    "accessed_at": "2026-12-21",
+    "reliability": "high",
+    "claim_scope": "chain_support_discontinuation_tezos_kava",
+    "stablecoin_ids": [
+      "sog_st_usdt"
+    ],
+    "organization_ids": [
+      "sog_issuer_tether"
+    ],
+    "event_ids": [
+      "sog_ev_usdt_tezos_kava_issuance_ceased_20261218"
+    ],
+    "claim_scopes": [
+      "issuance_cessation",
+      "redemption_deadline",
+      "event_date"
+    ],
+    "notes": "First-party Tether announcement, read in full. It states that all new issuance of USDt on Tezos and Kava ceased with immediate effect on 18 December 2026, that redemptions remain available for 12 months until 18 December 2027 in accordance with Tether's Terms of Service, and that eligible customers may redeem before the deadline or swap into USDt on other chains through third-party platforms. It gives the strategic review of blockchain transport layers as the reason and identifies Tether International, S.A. de C.V. as the issuer. It does not state the treatment of tokens remaining after 18 December 2027, and the page text reviewed did not display a separate publication date, so published_at is left null."
   }
 ]

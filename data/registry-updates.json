@@ -1,5 +1,17 @@
 [
   {
+    "id": "sog_update_2026_12_21_usdt_tezos_kava",
+    "date": "2026-12-21",
+    "title": "USDT Tezos and Kava issuance cessation recorded",
+    "category": "data",
+    "summary": "Recorded Tether's announcement that all new USDt issuance on Tezos and Kava ceased effective December 18, 2026, with redemptions remaining available until December 18, 2027 under its Terms of Service. This is a chain-level change; USDT remains active.",
+    "related_paths": [
+      "/stablecoin/usdt/",
+      "/event/sog_ev_usdt_tezos_kava_issuance_ceased_20261218/",
+      "/updates/"
+    ]
+  },
+  {
     "id": "sog_update_2026_12_20_stablr_court_process",
     "date": "2026-12-20",
     "title": "StablR court-process update and shared event subjects",

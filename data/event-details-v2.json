@@ -592,5 +592,22 @@
       "sog_src_paypay_binance_pay_hivex_20260930"
     ],
     "event_detail_kind": "other"
+  },
+  {
+    "id": "sog_ev_usdt_tezos_kava_issuance_ceased_20261218",
+    "title": "Tether ceases new USDT issuance on Tezos and Kava; redemption window runs to December 2027",
+    "subject_stablecoin_ids": [
+      "sog_st_usdt"
+    ],
+    "subject_organization_ids": [
+      "sog_issuer_tether"
+    ],
+    "evidence_ids": [
+      "sog_src_tether_tezos_kava_discontinuation_20261218"
+    ],
+    "event_detail_kind": "redemption_change",
+    "redemption_change_detail": {
+      "summary": "New USDt issuance on Tezos and Kava ceased effective 18 December 2026. Tether says redemptions will remain available until 18 December 2027 under its Terms of Service, and eligible customers may instead swap into USDt on other chains through supporting third-party platforms. USDT itself remains active."
+    }
   }
 ]
