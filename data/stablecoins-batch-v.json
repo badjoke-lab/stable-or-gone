@@ -13,18 +13,18 @@
     "collateral_model":"fiat_reserve_backed_e_money",
     "reserve_disclosure_status":"issuer_proof_of_reserve_and_independent_review_program",
     "redemption_status":"suspended_winding_up_claims_process_pending",
-    "who_can_redeem":"Minting and redemption remain suspended. StablR stated on 2026-11-06 that holder claims will be addressed in the court-supervised winding-up process; no claims process had opened at last verification.",
+    "who_can_redeem":"Minting and redemption remain suspended. StablR stated on 2026-11-06 that holder claims will be addressed in the court-supervised winding-up process. StablR's 2026-12-17 notification states that the first court hearing is scheduled and that no redemptions, payments, or token transfers are being made; no liquidator appointment or formal claims procedure had been announced at that date.",
     "retail_redemption":"not_public_retail_flow",
     "institutional_redemption":"suspended_pending_winding_up",
     "minimum_redemption":"terms_and_account_eligibility_dependent",
     "redemption_region_notes":"Business onboarding, account verification, bank-account registration, wallet whitelisting, jurisdictional eligibility, and current incident-response restrictions apply.",
-    "redemption_notes":"StablR documentation describes 1:1 fiat conversion infrastructure, but current state is governed by the incident suspension and the announced dissolution: shareholders resolved on 2026-11-03 to seek dissolution and winding-up through the Maltese Civil Court (Commercial Section), a court application was filed on 2026-11-06, and holder claims are to be addressed in the winding-up under court directions. Reserve assets backing lawfully issued tokens were stated to remain in segregated accounts separate from company funds.",
+    "redemption_notes":"StablR documentation describes 1:1 fiat conversion infrastructure, but current state is governed by the incident suspension and the announced dissolution: shareholders resolved on 2026-11-03 to seek dissolution and winding-up through the Maltese Civil Court (Commercial Section), a court application was filed on 2026-11-06, and holder claims are to be addressed in the winding-up under court directions. Reserve assets backing lawfully issued tokens were stated to remain in segregated accounts separate from company funds, restated in the 2026-12-17 notification, which also reports that the first court hearing is scheduled and that claims will be formally addressed in the winding-up subject to the court's determination.",
     "launch_date":null,
     "discontinued_date":null,
     "summary":"EUR-referenced StablR electronic money token. After the May 2026 security incident and unauthorized issuance, minting and redemption remained suspended; on 2026-11-06 StablR announced that shareholders had resolved to seek dissolution and winding-up through the Maltese Civil Court, with holder claims to be addressed in the winding-up process.",
     "confidence":"high",
-    "last_verified_at":"2026-12-10",
-    "notes":"Growth Batch V. Dissolution and winding-up recorded 2026-12-10 from StablR official notifications of 2026-10-19 and 2026-11-06; discontinued_date remains null until the court-supervised winding-up outcome is verified. Recorded as winding down, not as a completed redemption failure."
+    "last_verified_at":"2026-12-20",
+    "notes":"Growth Batch V. Dissolution and winding-up recorded 2026-12-10 from StablR official notifications of 2026-10-19 and 2026-11-06; discontinued_date remains null until the court-supervised winding-up outcome is verified. Recorded as winding down, not as a completed redemption failure. Court-process status re-verified 2026-12-20 against the StablR notification of 2026-12-17; the scheduled first hearing is recorded as scheduled, not as held."
   },
   {
     "id":"sog_st_stablrusdr",
@@ -41,17 +41,17 @@
     "collateral_model":"fiat_reserve_backed_e_money",
     "reserve_disclosure_status":"issuer_proof_of_reserve_and_independent_review_program",
     "redemption_status":"suspended_winding_up_claims_process_pending",
-    "who_can_redeem":"Minting and redemption remain suspended. StablR stated on 2026-11-06 that holder claims will be addressed in the court-supervised winding-up process; no claims process had opened at last verification.",
+    "who_can_redeem":"Minting and redemption remain suspended. StablR stated on 2026-11-06 that holder claims will be addressed in the court-supervised winding-up process. StablR's 2026-12-17 notification states that the first court hearing is scheduled and that no redemptions, payments, or token transfers are being made; no liquidator appointment or formal claims procedure had been announced at that date.",
     "retail_redemption":"not_public_retail_flow",
     "institutional_redemption":"suspended_pending_winding_up",
     "minimum_redemption":"terms_and_account_eligibility_dependent",
     "redemption_region_notes":"Business onboarding, account verification, bank-account registration, wallet whitelisting, jurisdictional eligibility, and current incident-response restrictions apply.",
-    "redemption_notes":"StablR documentation describes 1:1 fiat conversion infrastructure, but current state is governed by the incident suspension and the announced dissolution: shareholders resolved on 2026-11-03 to seek dissolution and winding-up through the Maltese Civil Court (Commercial Section), a court application was filed on 2026-11-06, and holder claims are to be addressed in the winding-up under court directions. Reserve assets backing lawfully issued tokens were stated to remain in segregated accounts separate from company funds.",
+    "redemption_notes":"StablR documentation describes 1:1 fiat conversion infrastructure, but current state is governed by the incident suspension and the announced dissolution: shareholders resolved on 2026-11-03 to seek dissolution and winding-up through the Maltese Civil Court (Commercial Section), a court application was filed on 2026-11-06, and holder claims are to be addressed in the winding-up under court directions. Reserve assets backing lawfully issued tokens were stated to remain in segregated accounts separate from company funds, restated in the 2026-12-17 notification, which also reports that the first court hearing is scheduled and that claims will be formally addressed in the winding-up subject to the court's determination.",
     "launch_date":null,
     "discontinued_date":null,
     "summary":"USD-referenced StablR electronic money token. After the May 2026 security incident and unauthorized issuance, minting and redemption remained suspended; on 2026-11-06 StablR announced that shareholders had resolved to seek dissolution and winding-up through the Maltese Civil Court, with holder claims to be addressed in the winding-up process.",
     "confidence":"high",
-    "last_verified_at":"2026-12-10",
-    "notes":"Growth Batch V. Dissolution and winding-up recorded 2026-12-10 from StablR official notifications of 2026-10-19 and 2026-11-06; discontinued_date remains null until the court-supervised winding-up outcome is verified. Recorded as winding down, not as a completed redemption failure."
+    "last_verified_at":"2026-12-20",
+    "notes":"Growth Batch V. Dissolution and winding-up recorded 2026-12-10 from StablR official notifications of 2026-10-19 and 2026-11-06; discontinued_date remains null until the court-supervised winding-up outcome is verified. Recorded as winding down, not as a completed redemption failure. Court-process status re-verified 2026-12-20 against the StablR notification of 2026-12-17; the scheduled first hearing is recorded as scheduled, not as held."
   }
 ]

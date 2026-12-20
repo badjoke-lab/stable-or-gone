@@ -13,8 +13,8 @@
     "profiles": 146,
     "events": 238,
     "event_details": 238,
-    "evidence": 676,
-    "evidence_relations": 676,
+    "evidence": 677,
+    "evidence_relations": 677,
     "reserve_reports": 131,
     "known_unknowns": 386,
     "regulatory_notes": 10,
@@ -29,13 +29,13 @@
   "expected_public_record_counts": {
     "primary_records": 146,
     "events": 238,
-    "evidence": 676
+    "evidence": 677
   },
   "expected_public_breakdown_counts": {
     "stablecoins": 146,
     "organizations": 126,
     "relationships": 158,
-    "evidence_relations": 676,
+    "evidence_relations": 677,
     "reserve_reports": 131,
     "known_unknowns": 386,
     "regulatory_notes": 10,

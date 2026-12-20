@@ -28,7 +28,7 @@
 | profiles | 146 |
 | events | 238 |
 | event_details | 238 |
-| evidence | 676 |
+| evidence | 677 |
 | reserve_reports | 131 |
 | known_unknowns | 386 |
 | regulatory_notes | 10 |

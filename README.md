@@ -32,15 +32,15 @@ New records and notable updates are posted on Bluesky: [@cryptoregnet.bsky.socia
 
 ## Current registry
 
-Counts at the current reviewed canonical checkpoint, `sog_batch_ap_deusd_canonical_146_2026_12_04` (recorded 2026-12-04, PR #699, in `docs/migration/current-canonical-checkpoint.json`), recounted from the canonical data groups on `main` when this section was last updated. The live figures are always in [stats JSON](https://www.stableorgone.com/data/stats.json); this block is a dated snapshot, not a perpetually current claim.
+Counts at the current reviewed canonical checkpoint, `sog_batch_ap_deusd_canonical_146_2026_12_04` (recorded 2026-12-04, PR #699, in `docs/migration/current-canonical-checkpoint.json`), recounted from the canonical data groups on `main` when this section was last updated (2026-12-20). The live figures are always in [stats JSON](https://www.stableorgone.com/data/stats.json); this block is a dated snapshot, not a perpetually current claim.
 
 ```text
 Canonical stable assets: 146
 Organizations: 126
 Relationships: 158
 Events: 238
-Evidence: 676
-Evidence Relations: 676
+Evidence: 677
+Evidence Relations: 677
 Deployments: 218
 Market Access Records: 17
 Reserve Reports: 131

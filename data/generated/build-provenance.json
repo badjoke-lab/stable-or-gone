@@ -13,7 +13,7 @@
     "profiles": 146,
     "events": 238,
     "event_details": 238,
-    "evidence": 676,
+    "evidence": 677,
     "reserve_reports": 131,
     "known_unknowns": 386,
     "regulatory_notes": 10,
@@ -22,7 +22,7 @@
     "stable_asset_relationships": 5,
     "reserve_components": 183,
     "income_profiles": 146,
-    "evidence_relations": 676
+    "evidence_relations": 677
   },
   "route_counts": {
     "stablecoin_detail": 146,
