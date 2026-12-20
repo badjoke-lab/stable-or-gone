@@ -31,7 +31,14 @@ const primaryRelationship = primaryResolution.relationship;
 const primaryOrganization = primaryRelationship ? organizationById.get(primaryRelationship.organization_id) : undefined;
 const primaryOrganizationTaxonomy = primaryOrganization ? resolveOrganizationTaxonomy(primaryOrganization) : null;
 const events = getEvents().filter((item) => item.subject_stablecoin_ids?.includes(coin.id) || item.stablecoin_id === coin.id).sort((a, b) => String(a.event_date ?? '').localeCompare(String(b.event_date ?? '')));
-const datedEvents = [...events].filter((event) => event.event_date).sort((a, b) => String(b.event_date).localeCompare(String(a.event_date)));
+// A shared announcement can produce one record per affected asset on the same
+// date, and every record now names all of its subjects. On a date tie the
+// dossier should lead with its own asset's record, not a sibling's.
+const datedEvents = [...events].filter((event) => event.event_date).sort((a, b) =>
+  String(b.event_date).localeCompare(String(a.event_date)) ||
+  Number(b.stablecoin_id === coin.id) - Number(a.stablecoin_id === coin.id) ||
+  a.id.localeCompare(b.id)
+);
 const latestMaterialEvent = datedEvents[0];
 const latestMaterialEventTitle = latestMaterialEvent ? eventPublicCopy[latestMaterialEvent.id]?.title ?? latestMaterialEvent.title : null;
 const latestMaterialEventSummary = latestMaterialEvent?.description ? cleanPublicText(latestMaterialEvent.description) : null;
