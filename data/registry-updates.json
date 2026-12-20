@@ -1,5 +1,19 @@
 [
   {
+    "id": "sog_update_2026_12_20_stablr_court_process",
+    "date": "2026-12-20",
+    "title": "StablR court-process update and shared event subjects",
+    "category": "data",
+    "summary": "Recorded StablR's December 17 notification that the first court hearing on the dissolution application is scheduled, minting and redemption of EURR and USDR remain suspended, and no liquidator or formal claims procedure has been announced. The eight StablR incident, recovery, containment, and dissolution events now list both EURR and USDR as subjects, because each announcement covers both tokens, and the methodology evidence counts are derived from the canonical data instead of hand-written figures.",
+    "related_paths": [
+      "/stablecoin/stablr-eurr/",
+      "/stablecoin/stablr-usdr/",
+      "/event/sog_ev_eurr_dissolution_20261106/",
+      "/methodology/",
+      "/maintenance/"
+    ]
+  },
+  {
     "id": "sog_update_2026_12_11_gyen_redemption_closure",
     "date": "2026-12-11",
     "title": "GYEN direct redemption closure recorded",

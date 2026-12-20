@@ -10,7 +10,7 @@
     "profiles": 146,
     "events": 238,
     "event_details": 238,
-    "evidence": 676,
+    "evidence": 677,
     "reserve_reports": 131,
     "known_unknowns": 386,
     "regulatory_notes": 10,
@@ -405,7 +405,7 @@
       "independent_news_or_analysis": 28,
       "legal_or_terms": 22,
       "official_documentation_or_product": 274,
-      "official_statement_or_announcement": 221,
+      "official_statement_or_announcement": 222,
       "onchain_record_or_explorer": 22,
       "other_or_unknown": 2,
       "regulatory_or_court": 8,
@@ -462,7 +462,7 @@
       "official_protocol_guide": 4,
       "official_protocol_milestone": 2,
       "official_protocol_roadmap": 1,
-      "official_protocol_update": 6,
+      "official_protocol_update": 7,
       "official_report": 2,
       "official_repository": 12,
       "official_social": 3,
@@ -507,29 +507,29 @@
       "governance_primary": 21,
       "government_or_legal": 8,
       "independent_third_party": 38,
-      "subject_controlled": 545,
+      "subject_controlled": 546,
       "technical_primary": 38,
       "unknown": 2
     },
     "evidence_primary_states": {
-      "primary": 632,
+      "primary": 633,
       "secondary": 44
     },
     "evidence_reliabilities": {
-      "high": 572,
+      "high": 573,
       "medium": 104
     },
     "canonical_evidence_reliabilities_raw": {
-      "high": 572,
+      "high": 573,
       "medium": 104
     },
     "evidence_archive_states": {
-      "archive_index": 486,
+      "archive_index": 487,
       "direct_snapshot": 65,
       "not_recorded": 125
     },
     "evidence_relation_kinds": {
-      "explicit_v2": 576,
+      "explicit_v2": 577,
       "legacy_subject_projection": 100
     },
     "evidence_claim_scopes_non_exclusive": {
@@ -749,7 +749,8 @@
       "counterparties": 1,
       "counterparty_route": 1,
       "coupon_mechanism": 1,
-      "court_application": 1,
+      "court_application": 2,
+      "court_hearing_scheduled_and_holder_claims_pending_winding_up": 1,
       "credit_mechanics": 1,
       "credit_supply_demand_and_stabilization_mechanics": 1,
       "crvusd_protocol_lifecycle_context": 1,
@@ -1051,7 +1052,7 @@
       "hkdap_reserve_trust_segregation_and_structure": 1,
       "holder redemption right, Circle Mint eligibility, reserve ownership for users, reserve segregation, and one-to-one redemption": 1,
       "holder_action": 2,
-      "holder_claims_process": 1,
+      "holder_claims_process": 2,
       "holdstation_pay_vietnam_stablecoin_fiat_access": 1,
       "HoneyFactory": 1,
       "identity": 110,
@@ -1298,7 +1299,7 @@
       "mint_burn_mechanics": 1,
       "mint_controller": 1,
       "mint_redeem_condition": 1,
-      "mint_redeem_suspension": 2,
+      "mint_redeem_suspension": 3,
       "mint_redemption": 1,
       "mint_redemption_and_related_asset": 1,
       "mint_transfer_redeem": 1,
@@ -1731,7 +1732,7 @@
       "seeding_phase_and_full_live_condition": 1,
       "seeding_start": 1,
       "segregated_accounts": 1,
-      "segregated_reserve_assets": 2,
+      "segregated_reserve_assets": 3,
       "segregation": 3,
       "seigniorage_model": 1,
       "sekau_identity_reserves_redemption_access_and_contracts": 1,
@@ -2355,7 +2356,7 @@
     },
     "evidence_archive_not_recorded": {
       "count": 125,
-      "share": 0.1849
+      "share": 0.1846
     },
     "evidence_polluted_reliability_compatibility": {
       "count": 0,

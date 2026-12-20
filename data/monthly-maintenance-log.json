@@ -1,5 +1,64 @@
 [
   {
+    "month": "2026-12",
+    "status": "in_progress",
+    "as_of": "2026-12-20",
+    "public_summary": "December maintenance has focused on current-status accuracy: recording wind-downs and redemption closures from primary announcements, correcting event subjects where one announcement covers more than one asset, and replacing hand-written public counts with figures derived from the canonical data. The July entry below is preserved as it was recorded; this log was not kept monthly between August and November, and that gap is left visible rather than backfilled.",
+    "checks": [
+      {
+        "check_id": "canonical_data_validation",
+        "result": "passed",
+        "summary": "Canonical registry validation runs on every pull request and remains green for the reviewed public data set."
+      },
+      {
+        "check_id": "registry_v2_v3_parity",
+        "result": "passed",
+        "summary": "Registry v2/v3 machine-readable parity remains green, with baselines synchronized in the same pull request as each data change."
+      },
+      {
+        "check_id": "statistics_history_immutability",
+        "result": "passed",
+        "summary": "Statistics history and dated checkpoints stay immutable; corrections change present-tense claims only."
+      },
+      {
+        "check_id": "site_architecture_contract",
+        "result": "passed",
+        "summary": "Public route inventory and navigation architecture remain contract-valid."
+      },
+      {
+        "check_id": "responsive_accessibility_contract",
+        "result": "passed",
+        "summary": "Responsive and accessibility contract validation remains green on the reviewed public surfaces."
+      },
+      {
+        "check_id": "publication_feed_contract",
+        "result": "passed",
+        "summary": "The Update Feed remains bound to registry publication history and separate from historical subject-change dates."
+      }
+    ],
+    "counts": {
+      "canonical_stable_assets": 146,
+      "publication_feed_entries": 28
+    },
+    "public_surface_releases": [
+      {
+        "id": "maintenance_checkpoint_december_2026",
+        "label": "Registry Health checkpoint for December 2026",
+        "route": "/maintenance/"
+      },
+      {
+        "id": "methodology_derived_evidence_counts",
+        "label": "Methodology evidence counts derived from canonical data",
+        "route": "/methodology/"
+      }
+    ],
+    "next_focus": [
+      "Keep this log monthly from December onward, closing each month after its month-end review.",
+      "Continue current-status review of winding-down and suspended assets against primary announcements, without recording scheduled steps as completed.",
+      "Continue source-link, correction, and public-surface contract review without exposing internal monitoring rows or unreviewed candidates."
+    ]
+  },
+  {
     "month": "2026-07",
     "status": "in_progress",
     "as_of": "2026-07-10",
