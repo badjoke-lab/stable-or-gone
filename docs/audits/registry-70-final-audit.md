@@ -26,9 +26,9 @@
 | relationships | 158 |
 | classifications | 146 |
 | profiles | 146 |
-| events | 238 |
-| event_details | 238 |
-| evidence | 677 |
+| events | 239 |
+| event_details | 239 |
+| evidence | 678 |
 | reserve_reports | 131 |
 | known_unknowns | 386 |
 | regulatory_notes | 10 |

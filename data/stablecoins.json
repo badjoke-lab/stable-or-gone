@@ -18,14 +18,14 @@
     "retail_redemption": "unknown_or_limited",
     "institutional_redemption": "available_to_verified_customers_subject_to_terms",
     "minimum_redemption": "subject_to_current_tether_terms",
-    "redemption_region_notes": "Tether terms include prohibited-person, jurisdiction, sanctions, service-eligibility, and chain-support restrictions. SOG separates issuer redemption from secondary-market liquidity and from wrapped or bridged tokens.",
+    "redemption_region_notes": "Tether terms include prohibited-person, jurisdiction, sanctions, service-eligibility, and chain-support restrictions. SOG separates issuer redemption from secondary-market liquidity and from wrapped or bridged tokens. On Tezos and Kava specifically, Tether ceased all new USDt issuance effective 18 December 2026 and says redemptions will remain available until 18 December 2027 under its Terms of Service.",
     "redemption_notes": "PR-024D separates current Tether reserve/transparency statements, legal redemption terms, chain-support limits, and historical CFTC reserve-representation context. This is not a safety score.",
     "launch_date": "2014-10-06",
     "discontinued_date": null,
     "summary": "USD-pegged stablecoin issued by Tether. SOG treats USDT as active while keeping reserve disclosure, assurance history, issuer redemption terms, multichain support, bridged-token risk, and historical regulatory context as separate evidence-backed layers.",
     "confidence": "medium",
-    "last_verified_at": "2026-06-04",
-    "notes": "Deepened in PR-024D. Transparency and legal terms are recorded as current issuer sources; CFTC 2021 is treated as historical reserve-representation context. Exact assurance-report periods and complete chain-by-chain deployment status still need source-level review."
+    "last_verified_at": "2026-12-21",
+    "notes": "Deepened in PR-024D. Transparency and legal terms are recorded as current issuer sources; CFTC 2021 is treated as historical reserve-representation context. Exact assurance-report periods and complete chain-by-chain deployment status still need source-level review. Reviewed 2026-12-21 for chain support only: Tether's announcement discontinuing USDt support on Tezos and Kava is recorded as a chain-level event, with USDT remaining active. Reserve, assurance and exact redemption terms were not re-verified in that pass."
   },
   {
     "id": "sog_st_usdc",
