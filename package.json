@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "astro dev",
     "build": "npm run validate:guides && npm run build:site",
-    "build:site": "npm run generate:deployment-taxonomy && npm run generate:provenance && astro build",
+    "build:site": "node scripts/validate-json-parse.mjs && npm run generate:deployment-taxonomy && npm run generate:provenance && astro build && node scripts/validate-json-parse.mjs dist data/generated",
     "preview": "astro preview",
     "check": "astro check",
     "monitor:review": "node scripts/monitoring/run.mjs",
@@ -89,6 +89,7 @@
     "validate:terminal-queue": "node scripts/validate-terminal-date-unresolved.mjs",
     "validate:reserve-applicability": "node scripts/validate-reserve-report-applicability.mjs",
     "validate:candidates": "node scripts/validate-candidate-stable-assets.mjs",
+    "validate:json-parse": "node scripts/validate-json-parse.mjs",
     "validate:data": "node scripts/validate-data.mjs",
     "validate:compat": "node scripts/validate-registry-v2-compat.mjs",
     "validate:classification": "node scripts/validate-stablecoin-classification-v2.mjs",
