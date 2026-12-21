@@ -1,6 +1,45 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import EditorialPageHeader from '../../components/EditorialPageHeader.astro';
+import { formatPublicLabel } from '../../utils/displayLabels';
+import { loadStatsInput } from '../../../scripts/stats/load-stats-input.mjs';
+
+// The explanatory cards above this index say what the model words mean, but
+// they never said which records carry which classification, so the page
+// linked to no record at all. The index below reads the same canonical input
+// as the statistics model, which keeps these counts identical to the counts
+// on /stats/ instead of letting two loaders drift apart.
+//
+// Two recorded axes stay separate because they answer different questions.
+// The stabilization mechanism is one value per asset, and hybrid and unknown
+// keep their own sections rather than being pushed into a category the
+// record does not support. Backing types are multi-select, so an asset with
+// cash and government securities appears under both and the section counts
+// add up to more than the asset total.
+const input = loadStatsInput(process.cwd()) as any;
+const classificationById = new Map((input.classifications ?? []).map((row: any) => [row.id, row]));
+const assets = (input.stablecoins ?? []).map((coin: any) => {
+  const classification = classificationById.get(coin.id) ?? {};
+  return {
+    slug: coin.slug,
+    name: coin.name,
+    symbol: coin.symbol ?? null,
+    lifecycle: classification.lifecycle_status ?? 'unknown',
+    mechanism: classification.stabilization_mechanism ?? 'unknown',
+    backingTypes: classification.backing_types?.length ? classification.backing_types : ['unknown']
+  };
+}).sort((left: any, right: any) => left.name.localeCompare(right.name, 'en') || left.slug.localeCompare(right.slug));
+const groupAssets = (values: (asset: any) => string[]) => {
+  const groups = new Map<string, any[]>();
+  for (const asset of assets) for (const value of values(asset)) groups.set(value, [...(groups.get(value) ?? []), asset]);
+  return [...groups.entries()]
+    .map(([key, records]) => ({ key, label: formatPublicLabel(key), records }))
+    .sort((left, right) => right.records.length - left.records.length || left.label.localeCompare(right.label, 'en'));
+};
+const mechanismGroups = groupAssets((asset) => [asset.mechanism]);
+const backingGroups = groupAssets((asset) => asset.backingTypes);
+const backingMemberships = backingGroups.reduce((sum, group) => sum + group.records.length, 0);
+const assetLabel = (asset: any) => asset.symbol ? `${asset.name} (${asset.symbol})` : asset.name;
 const models = [
   ['Fiat-backed', 'Backed by cash or other off-chain reserve assets.'],
   ['Crypto-collateralized', 'Backed by crypto assets held in smart contracts or protocol positions.'],
@@ -15,16 +54,53 @@ const models = [
 ---
 <BaseLayout title="Stablecoin Backing Models — Stable or Gone" description="A plain-language guide to fiat-backed, crypto-collateralized, algorithmic, synthetic, hybrid, and other stablecoin models." canonicalPath="/models/">
   <article class="editorial-reference-page" data-ui-v3-reference="models">
-    <EditorialPageHeader kind="reference" eyebrow="Reference / models" title="How stablecoins try to hold their value" description="Stablecoins use different reserve, collateral, and stabilization methods. These categories describe the main design used by each record." facts={[{ label: 'Model records', value: models.length }, { label: 'Purpose', value: 'Comparison' }, { label: 'Unknown state', value: 'Preserved' }]} />
+    <EditorialPageHeader kind="reference" eyebrow="Reference / models" title="How stablecoins try to hold their value" description="Stablecoins use different reserve, collateral, and stabilization methods. These categories describe the main design used by each record." facts={[{ label: 'Model records', value: models.length }, { label: 'Canonical assets', value: assets.length }, { label: 'Unknown state', value: 'Preserved' }]} />
     <section class="reference-section" id="model-index">
       <div class="reference-section-heading"><h2>Backing and stabilization models</h2><p>These labels summarize the dominant public design. Hybrid and uncertain records remain explicit instead of being forced into a single category.</p></div>
       <div class="reference-entry-grid">
         {models.map(([name, modelDescription]) => <article><h2>{name}</h2><p>{modelDescription}</p></article>)}
       </div>
     </section>
+    <section class="reference-section" id="recorded-mechanisms">
+      <div class="reference-section-heading"><h2>Records by recorded stabilization mechanism</h2><p>Every one of the {assets.length} canonical assets appears once below, under the single stabilization mechanism its classification records. Hybrid records stay hybrid and unresolved records stay unknown; neither is forced into a single-method category to make the index look tidy. The order follows how many records this registry holds, which describes registry coverage and is not a ranking of models or assets.</p></div>
+      {mechanismGroups.map((group) => (
+        <div class="model-record-group" id={`mechanism-${group.key}`} data-record-group={`mechanism:${group.key}`} data-record-count={group.records.length}>
+          <h3>{group.label} <span>{group.records.length} {group.records.length === 1 ? 'record' : 'records'}</span></h3>
+          {group.key === 'hybrid' && <p class="model-record-note">These records combine more than one reserve or stabilization method, so the backing-type index further down is the place to see what each one combines.</p>}
+          {group.key === 'unknown' && <p class="model-record-note">Public information reviewed so far is not sufficient to record a mechanism for these assets. Unknown here is a statement about the evidence, not a claim about the design.</p>}
+          <ul class="model-record-list">
+            {group.records.map((asset) => <li><a href={`/stablecoin/${asset.slug}/`}>{assetLabel(asset)}</a><span>{formatPublicLabel(asset.lifecycle)} · {asset.backingTypes.map((value: string) => formatPublicLabel(value)).join(', ')}</span></li>)}
+          </ul>
+        </div>
+      ))}
+    </section>
+    <section class="reference-section" id="recorded-backing-types">
+      <div class="reference-section-heading"><h2>Records by recorded backing type</h2><p>Backing is multi-select in the canonical classification. An asset backed by cash and government securities is listed under both, so these {backingGroups.length} sections hold {backingMemberships} memberships for {assets.length} assets and their counts do not add up to the asset total. A recorded backing type says what the classification supports; it is not a reserve audit, and the dossier carries the disclosure status and evidence behind each record.</p></div>
+      {backingGroups.map((group) => (
+        <div class="model-record-group" id={`backing-${group.key}`} data-record-group={`backing:${group.key}`} data-record-count={group.records.length}>
+          <h3>{group.label} <span>{group.records.length} {group.records.length === 1 ? 'record' : 'records'}</span></h3>
+          {group.key === 'unknown' && <p class="model-record-note">No backing type is recorded for these assets yet. That gap belongs to the reviewed evidence and should not be read as unbacked.</p>}
+          {group.key === 'mixed' && <p class="model-record-note">Mixed is the recorded classification itself, not a remainder bucket invented for this page. The dossier explains the combination where the evidence supports one.</p>}
+          <ul class="model-record-links">
+            {group.records.map((asset) => <li><a href={`/stablecoin/${asset.slug}/`}>{assetLabel(asset)}</a></li>)}
+          </ul>
+        </div>
+      ))}
+    </section>
     <section class="reference-section">
       <div class="reference-section-heading"><h2>Use with record evidence</h2><p>A model label is a navigation aid, not a complete risk assessment or reserve claim.</p></div>
       <nav class="reference-actions" aria-label="Model reference links"><a href="/stablecoins/"><strong>Stablecoin register</strong><span>Compare the model labels attached to canonical records.</span></a><a href="/methodology/"><strong>Methodology</strong><span>Review backing, reserve, redemption, and value-state rules.</span></a><a href="/guides/reserve-disclosure-basics/"><strong>Reserve guide</strong><span>Learn how disclosure types differ across models.</span></a></nav>
     </section>
   </article>
+  <style>
+    .model-record-group{padding:16px 0;border-top:1px solid var(--ui-line)}
+    .model-record-group h3{margin:0 0 8px;font-size:18px}
+    .model-record-group h3 span{color:var(--ui-muted);font-size:13px;font-weight:400}
+    .model-record-note{max-width:84ch;color:var(--ui-muted);font-size:13px}
+    .model-record-list{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 28px}
+    .model-record-list li{display:grid;gap:1px;padding:7px 0;border-bottom:1px solid var(--ui-line-soft)}
+    .model-record-list span{color:var(--ui-muted);font-size:12px}
+    .model-record-links{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:5px 16px;font-size:14px}
+    @media(max-width:760px){.model-record-list{grid-template-columns:1fr}}
+  </style>
 </BaseLayout>

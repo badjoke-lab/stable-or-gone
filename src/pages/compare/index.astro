@@ -31,6 +31,17 @@ const assets: CompareAssetOption[] = projection.assets
   .sort((left: CompareAssetOption, right: CompareAssetOption) => left.name.localeCompare(right.name) || left.slug.localeCompare(right.slug));
 const groups: CompareGroupOption[] = compareConfig.groups.map((group: CompareGroupOption) => ({ id: group.id, label: group.label, description: group.description }));
 const presets: ComparePresetOption[] = comparePresets.presets;
+// The preset buttons only work once the client script runs, and the asset
+// names live inside select elements, so the built page linked to no record.
+// The same presets are listed as plain links further down: one link applies
+// the preset through the URL state the script already supports, and the
+// rest go to the dossiers for readers who would rather read a record than
+// compare it. Nothing here adds a selection the presets do not already make.
+const assetBySlug = new Map(assets.map((asset) => [asset.slug, asset]));
+const presetRecords = presets.map((preset) => ({
+  ...preset,
+  records: preset.asset_slugs.map((slug) => assetBySlug.get(slug)).filter(Boolean) as CompareAssetOption[]
+}));
 const title = 'Compare Stablecoin Records — Stable or Gone';
 const description = 'Compare two to four canonical stablecoin records across 19 dimensions, with values, readiness, freshness, and explicit unknowns kept separate.';
 const jsonLd = {
@@ -159,6 +170,24 @@ const presetJson = JSON.stringify(comparePresets).replace(/</g, '\u003c');
       <noscript><p class="compare-noscript">JavaScript is required for the interactive comparison matrix. The same canonical projection is available at <a href="/data/comparison.json">/data/comparison.json</a>.</p></noscript>
     </section>
 
+    <section class="compare-preset-records" aria-labelledby="compare-preset-records-heading">
+      <p class="compare-eyebrow">Starting points</p>
+      <h2 id="compare-preset-records-heading">Preset comparisons and the records in them</h2>
+      <p>Each preset is an editorial shortcut for choosing records and facet groups, and the selection stays editable after you open it. The dossier links are here for the opposite reading order: one record in full, with its evidence and known unknowns, before putting it beside another.</p>
+      <div class="compare-preset-record-grid">
+        {presetRecords.map((preset) => (
+          <article>
+            <h3><a href={`/compare/?preset=${preset.id}`}>{preset.label}</a></h3>
+            <p>{preset.description}</p>
+            <ul data-record-group={`preset:${preset.id}`} data-record-count={preset.records.length}>
+              {preset.records.map((asset) => <li><a href={`/stablecoin/${asset.slug}/`}>{asset.name}{asset.symbol ? ` (${asset.symbol})` : ''}</a></li>)}
+            </ul>
+          </article>
+        ))}
+      </div>
+      <p>Presets cover {new Set(presetRecords.flatMap((preset) => preset.records.map((asset) => asset.slug))).size} of the {projection.asset_count} canonical assets, so they are a way in rather than a shortlist. The <a href="/models/#recorded-mechanisms">stabilization-mechanism index</a> groups every asset by recorded model, which is usually the better place to find a pair worth comparing, and the <a href="/stats/">statistics page</a> opens each lifecycle group to its records when the question is about outcomes instead.</p>
+    </section>
+
     <section class="compare-method-note" aria-labelledby="compare-method-heading">
       <p class="compare-eyebrow">Reading the matrix</p>
       <h2 id="compare-method-heading">Separate facts, separate states</h2>
@@ -176,4 +205,13 @@ const presetJson = JSON.stringify(comparePresets).replace(/</g, '\u003c');
     import '../../scripts/compare-v1';
     import '../../scripts/compare-presets';
   </script>
+  <style>
+    .compare-preset-records{margin-top:22px}
+    .compare-preset-records>p{max-width:84ch}
+    .compare-preset-record-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px;margin:14px 0}
+    .compare-preset-record-grid article{padding:15px;border:1px solid var(--ui-line-soft);border-radius:var(--ui-radius-small);background:#08121b}
+    .compare-preset-record-grid h3{margin:0 0 6px;font-size:16px}
+    .compare-preset-record-grid p{color:var(--ui-muted);font-size:13px}
+    .compare-preset-record-grid ul{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:5px;font-size:14px}
+  </style>
 </BaseLayout>
