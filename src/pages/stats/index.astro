@@ -149,7 +149,7 @@ const discontinuationRows = Object.entries((stats.discontinuation?.by_year ?? {}
 const discontinuedRecorded = Number(stats.discontinuation?.recorded?.count ?? 0);
 const discontinuedNotRecorded = Number(stats.discontinuation?.not_recorded_count ?? 0);
 const historicalStatuses = new Set(['inactive', 'terminated', 'migrated', 'rebranded', 'collapsed', 'winding_down']);
-const classificationLifecycleById = new Map((input.classifications ?? []).map((row: any) => [row.id, row.lifecycle_status]));
+const classificationLifecycleById = new Map<string, any>((input.classifications ?? []).map((row: any) => [row.id, row.lifecycle_status]));
 const historicalWithoutDiscontinuedDate = (input.stablecoins ?? []).filter((row: any) => historicalStatuses.has(String(classificationLifecycleById.get(row.id) ?? '')) && !row.discontinued_date).length;
 
 const regulatoryTotal = Number(stats.regulatory_events?.total ?? 0);
@@ -212,10 +212,10 @@ const summaryLines = [
 // count above it. Large sets sit in a disclosure rather than being trimmed,
 // and backing types point at the complete index on /models/ instead of
 // repeating it here.
-const coinById = new Map((input.stablecoins ?? []).map((row: any) => [row.id, row]));
-const classById = new Map((input.classifications ?? []).map((row: any) => [row.id, row]));
-const profileById = new Map((input.profiles ?? []).map((row: any) => [row.id, row]));
-const organizationById = new Map((input.organizations ?? []).map((row: any) => [row.id, row]));
+const coinById = new Map<string, any>((input.stablecoins ?? []).map((row: any) => [row.id, row]));
+const classById = new Map<string, any>((input.classifications ?? []).map((row: any) => [row.id, row]));
+const profileById = new Map<string, any>((input.profiles ?? []).map((row: any) => [row.id, row]));
+const organizationById = new Map<string, any>((input.organizations ?? []).map((row: any) => [row.id, row]));
 const assetRecord = (id: string) => {
   const coin = coinById.get(id);
   return coin ? { id, slug: coin.slug, label: coin.symbol ? `${coin.name} (${coin.symbol})` : coin.name, name: coin.name } : null;
@@ -251,7 +251,7 @@ const failedRecords = sortedAssets(allAssetIds.filter((id: string) => (lifecycle
     mechanism: classById.get(record.id)?.stabilization_mechanism ?? 'unknown',
     backingTypes: classById.get(record.id)?.backing_types?.length ? classById.get(record.id).backing_types : ['unknown']
   }));
-const eventById = new Map((input.events ?? []).map((row: any) => [row.id, row]));
+const eventById = new Map<string, any>((input.events ?? []).map((row: any) => [row.id, row]));
 const eventRecord = (event: any) => ({
   id: event.id,
   title: event.title,

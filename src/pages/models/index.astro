@@ -17,7 +17,7 @@ import { loadStatsInput } from '../../../scripts/stats/load-stats-input.mjs';
 // cash and government securities appears under both and the section counts
 // add up to more than the asset total.
 const input = loadStatsInput(process.cwd()) as any;
-const classificationById = new Map((input.classifications ?? []).map((row: any) => [row.id, row]));
+const classificationById = new Map<string, any>((input.classifications ?? []).map((row: any) => [row.id, row]));
 const assets = (input.stablecoins ?? []).map((coin: any) => {
   const classification = classificationById.get(coin.id) ?? {};
   return {
