@@ -3,6 +3,9 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildRegistryStats as buildBaseRegistryStats } from './generate-registry-stats.mjs';
 import { loadRegistryV2Baseline } from './load-registry-v2-baseline.mjs';
+import { buildValueStateStats } from './build-value-state-stats.mjs';
+import { buildPrimaryDisplayRelationshipStats } from './build-primary-display-relationship-stats.mjs';
+import { applyEvidenceSourceIdentityStats } from './build-evidence-source-identity-stats.mjs';
 
 const root = process.cwd();
 const baselinePath = path.join(root, 'docs/migration/registry-v2-baseline.json');
@@ -41,8 +44,25 @@ export function buildRegistryStats() {
   }
 }
 
-function runCli() {
+// The committed registry-stats.json is the base generation plus the
+// value-state, primary-display-relationship, and evidence-source-identity
+// sections. Those sections used to come only from three separate scripts
+// that each rewrote the file in place, so every writer that regenerated the
+// base -- this CLI, the batch-o CLI, and the registry integrity audit --
+// silently dropped them again, and scripts/validate-registry-stats.mjs,
+// which expects the complete file, could never pass on main. Writers must
+// use this composition; buildRegistryStats() stays base-only for callers
+// that only need canonical counts, such as build provenance.
+export function buildCompleteRegistryStats() {
   const stats = buildRegistryStats();
+  stats.value_states = buildValueStateStats(root);
+  stats.primary_display_relationships = buildPrimaryDisplayRelationshipStats(root);
+  applyEvidenceSourceIdentityStats(stats, root);
+  return stats;
+}
+
+function runCli() {
+  const stats = buildCompleteRegistryStats();
   fs.mkdirSync(path.dirname(outputPath), { recursive: true });
   fs.writeFileSync(outputPath, `${JSON.stringify(stats, null, 2)}\n`);
   console.log(`Generated registry stats for ${stats.registry.stablecoins} assets.`);

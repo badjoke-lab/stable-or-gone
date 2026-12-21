@@ -13,7 +13,10 @@
     "lifecycle",
     "composition",
     "coverage",
-    "quality"
+    "quality",
+    "value_states",
+    "primary_display_relationships",
+    "evidence_source_identities"
   ],
   "protected_minimums": {
     "stablecoins": 40

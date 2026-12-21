@@ -19,6 +19,16 @@ function sumObjectValues(value) {
   return Object.values(value).reduce((sum, count) => sum + count, 0);
 }
 
+// The committed file's generated_at comes from the baseline capture date.
+// SOURCE_DATE_EPOCH describes a build, not this committed input, and the
+// reproducible-build audit and the production deploy both set it (to a fixed
+// audit date and to the commit time respectively). Comparing against a
+// generation that honoured it would fail on generated_at alone in exactly
+// the workflows this validator is wired into, whatever the data said. Drop
+// it before generating the expectation; generated_at is still compared
+// exactly, against the baseline-derived value.
+delete process.env.SOURCE_DATE_EPOCH;
+
 const contract = readJson(contractPath);
 const current = readJson(outputPath);
 const expected = buildRegistryStats();

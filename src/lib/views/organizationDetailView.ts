@@ -4,7 +4,7 @@ import { getFunctionalRoleLabel, getRelationshipStatusLabel, resolveOrganization
 import { issuerPublicSummaries } from '../../data/issuerPublicCopy';
 import { eventPublicCopy } from '../../data/eventPublicCopy';
 import { getStablecoins, getRelationships, getEvents, getEvidence, getKnownUnknowns, type OrganizationRow } from '../data/registry';
-import { getCanonicalEvidenceRelations, getEvidenceSourceIdentities } from '../data/evidenceSources';
+import { getCompleteEvidenceRelations, getEvidenceSourceIdentities } from '../data/evidenceSources';
 import { resolveEvidenceIdentityId } from '../../../config/evidence-source-identities.mjs';
 
 export function buildOrganizationDetailView(organization: OrganizationRow) {
@@ -30,9 +30,18 @@ export function buildOrganizationDetailView(organization: OrganizationRow) {
   const historicalRelationships = relationships.filter((item) => item.relationship.status === 'ended' || Boolean(item.relationship.end_date));
   const events = allEvents.filter((event) => event.issuer_id === organization.id || event.subject_organization_ids?.includes(organization.id)).sort((left, right) => String(right.event_date ?? '').localeCompare(String(left.event_date ?? '')));
   const issuerControlEvents = events.filter((event) => event.event_detail_kind === 'issuer_control' || event.event_type === 'issuer_freeze');
-  const evidenceRelations = getCanonicalEvidenceRelations().filter((relation) => relation.organization_ids.includes(organization.id));
-  const sourceIdentityIds = new Set(evidenceRelations.map((relation) => relation.evidence_id));
-  const evidence = allEvidence.filter((source) => sourceIdentityIds.has(resolveEvidenceIdentityId(source.id)));
+  // Same ordering as the event view: the organization's own evidence rows
+  // first, source identities second. Taking every row that resolves to one
+  // of those identities would add alias rows recorded for other
+  // organizations and overstate the evidence relations shown here.
+  const evidenceRelations = getCompleteEvidenceRelations().filter((relation) => relation.organization_ids.includes(organization.id));
+  const evidenceRowIds = new Set(evidenceRelations.map((relation) => relation.evidence_id));
+  const evidence = allEvidence.filter((source) => evidenceRowIds.has(source.id));
+  // Identities come from the relation ids rather than the rows found above,
+  // because the complete relation set reaches evidence that getEvidence()
+  // does not carry -- Paxos Digital Singapore has a source identity and no
+  // row in that set, and deriving the count from rows reported it as none.
+  const sourceIdentityIds = new Set([...evidenceRowIds].map((id) => resolveEvidenceIdentityId(id)));
   const sourceIdentities = getEvidenceSourceIdentities().filter((source) => sourceIdentityIds.has(source.id));
   const knownUnknowns = getKnownUnknowns().filter((item) => item.issuer_id === organization.id);
   const taxonomy = resolveOrganizationTaxonomy(organization);

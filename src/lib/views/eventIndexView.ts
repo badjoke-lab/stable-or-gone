@@ -3,6 +3,7 @@ import { getPublicEventCategoryFilterOptions, getRecoveryFilterOptions, resolveE
 import { formatPublicLabel } from '../../utils/displayLabels';
 import { getEvidence, getEvents, getOrganizations, getStablecoins } from '../data/registry';
 import { getCanonicalEvidenceRelations } from '../data/evidenceSources';
+import { resolveEvidenceIdentityId } from '../../../config/evidence-source-identities.mjs';
 
 const unique = <T>(values: T[]) => [...new Set(values)];
 const option = (value: string, publicLabel = formatPublicLabel(value)) => ({ value, publicLabel });
@@ -26,7 +27,10 @@ export function buildEventIndexView() {
     const subjectNames = [...stablecoinNames, ...organizationNames];
     const relationSourceIds = evidenceRelations.filter((relation) => relation.event_ids.includes(event.id)).map((relation) => relation.evidence_id);
     const directSourceIds = evidence.filter((source) => source.event_id === event.id || source.event_ids?.includes(event.id)).map((source) => source.id);
-    const sourceIds = unique([...(event.evidence_ids ?? []), ...relationSourceIds, ...directSourceIds]);
+    // Relation ids arrive already resolved to source identities while the
+    // direct and declared ids are raw evidence rows, so mixing them counted
+    // an aliased source twice -- once under each id.
+    const sourceIds = unique([...(event.evidence_ids ?? []), ...relationSourceIds, ...directSourceIds].map((id) => resolveEvidenceIdentityId(id)));
     const publishers = unique(sourceIds.map((id) => evidenceById.get(id)?.publisher).filter(Boolean) as string[]);
     const title = eventPublicCopy[event.id]?.title ?? event.title;
     const description = eventPublicCopy[event.id]?.description ?? event.description ?? '';

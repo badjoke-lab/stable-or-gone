@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "astro dev",
     "build": "npm run validate:guides && npm run build:site",
-    "build:site": "node scripts/validate-json-parse.mjs && npm run generate:deployment-taxonomy && npm run generate:provenance && astro build && node scripts/validate-json-parse.mjs dist data/generated",
+    "build:site": "node scripts/validate-json-parse.mjs && node scripts/validate-registry-stats.mjs && npm run generate:deployment-taxonomy && npm run generate:provenance && astro build && node scripts/validate-json-parse.mjs dist data/generated",
     "preview": "astro preview",
     "check": "astro check",
     "monitor:review": "node scripts/monitoring/run.mjs",
@@ -49,6 +49,8 @@
     "validate:evidence-deduplication": "node scripts/validate-evidence-deduplication.mjs",
     "validate:evidence-deduplication-surfaces": "node scripts/validate-evidence-deduplication-public-surfaces.mjs",
     "prepare:evidence-deduplication": "npm run generate:evidence-deduplication && npm run validate:evidence-deduplication && npm run validate:evidence-deduplication-surfaces",
+    "validate:registry-stats": "node scripts/validate-registry-stats.mjs",
+    "generate:registry-stats": "node scripts/generate-registry-stats-batch-o.mjs",
     "generate:evidence-source-stats": "node scripts/build-evidence-source-identity-stats.mjs",
     "generate:record-public-copy-audit": "node scripts/collect-record-public-copy-audit.mjs",
     "validate:record-public-copy-audit": "node scripts/validate-record-public-copy-audit.mjs",

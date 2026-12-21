@@ -6,7 +6,8 @@
 // not valid JSON, and every CI workflow still passed. The reproducible-build
 // audit only checks that the build does not change that file, the statistics
 // workflow regenerates its own model instead of reading the committed file,
-// and scripts/validate-registry-stats.mjs is not wired into any workflow.
+// and scripts/validate-registry-stats.mjs was not wired into any workflow
+// (it is now, through build:site, once the committed file could pass it).
 // Nothing in CI actually parsed the committed generated output, so the
 // corruption was caught only by reading the diff.
 //
