@@ -1,8 +1,12 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { buildRegistryStats } from './generate-registry-stats-batch-o.mjs';
+import { buildCompleteRegistryStats } from './generate-registry-stats-batch-o.mjs';
 
-const regeneratedStats = buildRegistryStats();
+// This audit rewrites registry-stats.json before reading it back, so it must
+// write the complete composition. Writing the base generation here is one of
+// the paths that kept stripping the value_states,
+// primary_display_relationships, and evidence_source_identities sections.
+const regeneratedStats = buildCompleteRegistryStats();
 const statsPath = path.join(process.cwd(), 'data/generated/registry-stats.json');
 fs.mkdirSync(path.dirname(statsPath), { recursive: true });
 fs.writeFileSync(statsPath, `${JSON.stringify(regeneratedStats, null, 2)}\n`);
